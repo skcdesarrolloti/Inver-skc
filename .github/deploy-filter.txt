@@ -11,6 +11,7 @@
 - /docs/
 - /phpunit.xml
 - /README.md
+- /AGENTS.md
 
 # Propio de cada entorno: credenciales, logs y archivos subidos por usuarios
 - /config/local.php

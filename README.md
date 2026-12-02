@@ -2,6 +2,10 @@
 
 Sistema de valuación y gestión patrimonial inmobiliaria. PHP 8.2 + MySQL, sin framework.
 
+El mapa funcional, la arquitectura y los hallazgos de la revisión inicial están en
+[`docs/revision_proyecto_2026_12_02.md`](docs/revision_proyecto_2026_12_02.md).
+Las instrucciones de trabajo con commit y push están en [`AGENTS.md`](AGENTS.md).
+
 ## Estructura
 
 | Carpeta | Contenido |
