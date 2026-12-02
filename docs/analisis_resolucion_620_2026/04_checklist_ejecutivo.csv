@@ -1,0 +1,93 @@
+CHECKLIST EJECUTIVO - ADOPCION RESOLUCION 620 DE 2026 (IGAC),,,,,,,,,,
+Fecha de Elaboracion,2026-08-03,,,,,,,,
+Modulo Analizado,Avaluos Urbanos (InversKC),,,,,,,,,
+Responsable,Tecnico Senior / Product Owner,,,,,,,,
+Decision Requerida,Aprobacion de fases + cronograma,,,,,,,,
+
+FASE 1 - CRITICOS (Semana 1),,,,,,,,,
+#,Item,Tipo,Riesgo,Esfuerzo (h),Responsable,Aprobado?,Fecha Real,Observaciones
+1,Reemplazar catalogo de tratamientos urbanisticos (codigos POT 2026),Datos,MEDIO,2,Tecnico Senior,Pendiente,,Bloquea produccion
+2,Reemplazar catalogo de tipos PH (PH-R/C/I/M/X/H/S),Datos,MEDIO,1,Tecnico Senior,Pendiente,,
+3,Descargar y cargar SISPAC 2026,Datos,ALTO,6,Tecnico Senior + IGAC,Pendiente,,
+
+FASE 2 - OBLIGATORIOS (Semana 2),,,,,,,,,
+#,Item,Tipo,Riesgo,Esfuerzo (h),Responsable,Aprobado?,Fecha Real,Observaciones
+4,Hoja 33 - Conclusiones,Esquema,ALTO,2,Tecnico + UX,Pendiente,,Obligatorio en informe
+5,Hoja 34 - Limitaciones,Esquema,ALTO,2,Tecnico + UX,Pendiente,,Obligatorio en informe
+6,Hoja 35 - Recomendaciones,Esquema,ALTO,2,Tecnico + UX,Pendiente,,Obligatorio en informe
+7,Hoja 36 - Desviaciones metodologicas,Esquema,MEDIO,1,Tecnico + UX,Pendiente,,
+
+FASE 3 - TECNICOS (Semana 3),,,,,,,,,
+#,Item,Tipo,Riesgo,Esfuerzo (h),Responsable,Aprobado?,Fecha Real,Observaciones
+8,TIR por Zona (config JSON),Formula,ALTO,2,Tecnico Senior,Pendiente,,Obligatorio para enfoque residual
+9,Actualizar D02 Residual Dinamico (TIR + VPN),Formula,MEDIO,2,Tecnico Senior,Pendiente,,
+10,Test de Dixon (n<30),Calculo,BAJO,4,Tecnico,Pendiente,,Replicar patron de Chauvenet
+11,Test de Grubbs (n>30),Calculo,BAJO,4,Tecnico,Pendiente,,
+12,Validacion automatica de CV (<30%),Validacion,MEDIO,2,Tecnico,Pendiente,,Alerta visible
+13,Ross-Swan (depreciacion alternativa),Formula,BAJO,6,Tecnico Senior,Pendiente,,
+14,Factor AZO depreciacion funcional,Formula,BAJO,3,Tecnico,Pendiente,,
+
+FASE 4 - OPCIONALES (Semana 4),,,,,,,,,
+#,Item,Tipo,Riesgo,Esfuerzo (h),Responsable,Aprobado?,Fecha Real,Observaciones
+15,Bootstrap percentiles (P05/P50/P95),Calculo,BAJO,8,Tecnico,Pendiente,,Validar performance
+16,Vida util por tipo y zona climatica,Datos,BAJO,8,Tecnico,Pendiente,,
+17,SISPAC zonas / Barrios UCG,Datos,BAJO,4,Tecnico,Pendiente,,Acceso a MIDAS
+18,Factores AHP (Plusvalia Urbana y Ambiental),Formula,BAJO,6,Tecnico Senior,Pendiente,,
+19,Avaluo de servidumbres,Datos,BAJO,1,Tecnico,Pendiente,,
+20,Documentar norma_base y derogatorias,Metadata,BAJO,1,Tecnico,Pendiente,,Trazabilidad
+21,Deptos/Municipios desde MIDAS 2026,Datos,BAJO,2,Tecnico,Pendiente,,
+22,cse_pot_usos_matrix.php con POT 2026,Datos,BAJO,4,Tecnico,Pendiente,,
+23,cse_midas_normatividad_cache.php con MIDAS 2026,Cache,BAJO,4,Tecnico,Pendiente,,
+24,Factor M06 Sostenibilidad,Formula,BAJO,4,Tecnico,Pendiente,,
+
+FASE 5 - VALIDACION (Semana 5),,,,,,,,,
+#,Item,Tipo,Riesgo,Esfuerzo (h),Responsable,Aprobado?,Fecha Real,Observaciones
+25,QA end-to-end con 3 avalúos reales,Validacion,ALTO,8,QA Senior,Pendiente,,Validacion final pre-produccion
+26,Manual de usuario actualizado,Documentacion,MEDIO,6,Documentacion,Pendiente,,Para usuarios y auditores
+27,Pruebas de regresion sobre avalúos historicos,Validacion,ALTO,12,QA Senior,Pendiente,,
+
+RESUMEN DE ESFUERZO POR FASE,,,,,,,,,,
+Fase,Items,Horas Totales,Duracion (semanas),Estado,
+FASE 1 (Criticos),3,9,1,Pendiente,
+FASE 2 (Obligatorios),4,7,1,Pendiente,
+FASE 3 (Tecnicos),7,23,1,Pendiente,
+FASE 4 (Opcionales),10,41,1,Pendiente,
+FASE 5 (Validacion),3,26,1,Pendiente,
+TOTAL,27,106,5,,
+
+CRITERIOS DE ACEPTACION GLOBAL,,,,,,,,,,
+#,Criterio,Descripcion,Tipo,Estado,
+1,Avalúo certificado R 2026,Generar un avalúo de prueba bajo nueva metodologia y validar contra manual IGAC,Validacion Externa,Pendiente,
+2,Reporte de QA,Avalúos de prueba generan dictamen consistente con normas 2026,Validacion Interna,Pendiente,
+3,Manual de usuario,Manual refleja la nueva metodologia 2026,Documentacion,Pendiente,
+4,Capacitacion al equipo,Equipo de valuadores formado en nueva metodologia,Capacitacion,Pendiente,
+
+DECISIONES PENDIENTES,,,,,,,,,,
+#,Decision,Solicitado a,Fecha,Respuesta,
+1,Confirmar fechas de publicacion SISPAC 2026,IGAC / Gestion IGAC,,
+2,Confirmar MIDAS 2026 disponible,IGAC,,
+3,Confirmar POTs locales publicados para 2026,Alcaldias locales,,
+4,Aprobar fases 1-3 (criticos+obligatorios+tasa),Product Owner,,
+
+RIESGOS DEL PROYECTO,,,,,,,,,,
+#,Riesgo,Probabilidad,Impacto,Mitigacion,
+1,Demora en publicacion de SISPAC 2026,Media,Alta,Usar SISPAC temporal mientras se publica el oficial
+2,MIDAS 2026 no disponible,Media,Media,Mantener catalogos hard-coded como fallback
+3,POTs locales no actualizados,Alta,Media,Validar manualmente contra POT actual publicado
+4,Resistencia al cambio del equipo,Media,Media,Capacitacion + documentacion clara
+5,Errores de migracion de catalogos,Baja,Alta,QA exhaustivo + pruebas de regresion
+6,Compatibilidad con avaluos historicos,Media,Alta,Validacion de doble via (nuevo y antiguo sistema)
+
+CONTACTOS CLAVE,,,,,,,,,,
+#,Contacto,Rol,Email/Medio,Estado,
+1,IGAC Soporte,Validacion SISPAC,,
+2,Alcaldia de Cartagena,Consulta POT local,,
+3,Lider Tecnico Interno,Aprobacion de cambios,,
+4,QA Senior,Pruebas de regresion,,
+
+FIRMA DE APROBACION,,,,,,,,,,
+#,Rol,Nombre,Firma,Fecha,
+1,Product Owner,,,,,
+2,Lider Tecnico,,,,,
+3,Director de Avalúos,,,,,
+4,Compliance Officer,,,,,

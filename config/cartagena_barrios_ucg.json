@@ -1,0 +1,858 @@
+{
+    "source":  "Datos Abiertos Cartagena - Listado de barrios del Distrito de Cartagena",
+    "source_url":  "https://datosabiertos.cartagena.gov.co/dataset/listado-de-barrios-del-distrito-de-cartagena",
+    "updated_on":  "2026-04-24",
+    "total":  170,
+    "barrios":  [
+                    {
+                        "barrio":  "ANITA",
+                        "ucg":  "13",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "VILLA ESTRELLA",
+                        "ucg":  "6",
+                        "localidad":  "De la Virgen y Turistica"
+                    },
+                    {
+                        "barrio":  "VILLA ROSITA",
+                        "ucg":  "13",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "LAS PALMERAS",
+                        "ucg":  "7",
+                        "localidad":  "De la Virgen y Turistica"
+                    },
+                    {
+                        "barrio":  "NUEVO PARAISO",
+                        "ucg":  "6",
+                        "localidad":  "De la Virgen y Turistica"
+                    },
+                    {
+                        "barrio":  "EL POZON",
+                        "ucg":  "6",
+                        "localidad":  "De la Virgen y Turistica"
+                    },
+                    {
+                        "barrio":  "FREDONIA",
+                        "ucg":  "6",
+                        "localidad":  "De la Virgen y Turistica"
+                    },
+                    {
+                        "barrio":  "TERNERA",
+                        "ucg":  "13",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "PROVIDENCIA",
+                        "ucg":  "13",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "CIUDADELA 11 DE NOVIEMBRE",
+                        "ucg":  "14",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "SAN JOSE DE LOS CAMPANOS",
+                        "ucg":  "13",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "CIUDADELA 2000",
+                        "ucg":  "14",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "EL RECREO",
+                        "ucg":  "13",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "URBANIZACION SIMON BOLIVAR",
+                        "ucg":  "14",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "ALAMEDA LA VICTORIA",
+                        "ucg":  "14",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "SANTA MONICA",
+                        "ucg":  "12",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "VIEJO PORVENIR",
+                        "ucg":  "7",
+                        "localidad":  "De la Virgen y Turistica"
+                    },
+                    {
+                        "barrio":  "SAN JOSE OBRERO",
+                        "ucg":  "7",
+                        "localidad":  "De la Virgen y Turistica"
+                    },
+                    {
+                        "barrio":  "EL GALLO",
+                        "ucg":  "7",
+                        "localidad":  "De la Virgen y Turistica"
+                    },
+                    {
+                        "barrio":  "LA CONCEPCION",
+                        "ucg":  "13",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "NUEVO PORVENIR",
+                        "ucg":  "7",
+                        "localidad":  "De la Virgen y Turistica"
+                    },
+                    {
+                        "barrio":  "NUEVA DELHI",
+                        "ucg":  "14",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "CAMILO TORRES",
+                        "ucg":  "14",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "MARIA CANO",
+                        "ucg":  "14",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "ROSSEDAL",
+                        "ucg":  "14",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "JORGE ELIECER GAITAN",
+                        "ucg":  "14",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "CESAR FLOREZ",
+                        "ucg":  "14",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "VILLA RUBIA",
+                        "ucg":  "14",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "NUEVA JERUSALEN",
+                        "ucg":  "14",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "SECTORES UNIDOS",
+                        "ucg":  "14",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "LOS SANTANDERES",
+                        "ucg":  "14",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "LA SIERRITA",
+                        "ucg":  "14",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "SAN FERNANDO",
+                        "ucg":  "14",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "LA FLORIDA",
+                        "ucg":  "14",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "VILLA FANNY",
+                        "ucg":  "14",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "EL CARMEN",
+                        "ucg":  "8",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "SANTA LUCIA",
+                        "ucg":  "13",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "RUBI",
+                        "ucg":  "8",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "TRECE DE JUNIO",
+                        "ucg":  "7",
+                        "localidad":  "De la Virgen y Turistica"
+                    },
+                    {
+                        "barrio":  "OLAYA HERRERA (COM 6)",
+                        "ucg":  "6",
+                        "localidad":  "De la Virgen y Turistica"
+                    },
+                    {
+                        "barrio":  "LA CASTELLANA",
+                        "ucg":  "7",
+                        "localidad":  "De la Virgen y Turistica"
+                    },
+                    {
+                        "barrio":  "LOS ALPES",
+                        "ucg":  "7",
+                        "localidad":  "De la Virgen y Turistica"
+                    },
+                    {
+                        "barrio":  "EL REPOSO",
+                        "ucg":  "15",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "EL SOCORRO",
+                        "ucg":  "12",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "LA VICTORIA",
+                        "ucg":  "15",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "SAN PEDRO",
+                        "ucg":  "12",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "EL EDUCADOR",
+                        "ucg":  "15",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "LA CONSOLATA",
+                        "ucg":  "15",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "LOS JARDINES",
+                        "ucg":  "15",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "VILLA HERMOSA",
+                        "ucg":  "14",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "NELSON MANDELA",
+                        "ucg":  "14",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "NAZARENO",
+                        "ucg":  "14",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "LA ESMERALDA II",
+                        "ucg":  "14",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "JAIME PARDO LEAL",
+                        "ucg":  "15",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "LA ESMERALDA I",
+                        "ucg":  "14",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "MANUELA VERGARA DE CURI",
+                        "ucg":  "15",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "REPUBLICA DEL LIBANO",
+                        "ucg":  "5",
+                        "localidad":  "De la Virgen y Turistica"
+                    },
+                    {
+                        "barrio":  "ESPAÑA",
+                        "ucg":  "9",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "REPUBLICA DE VENEZUELA",
+                        "ucg":  "7",
+                        "localidad":  "De la Virgen y Turistica"
+                    },
+                    {
+                        "barrio":  "AMBERES",
+                        "ucg":  "9",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "BOSTON",
+                        "ucg":  "4",
+                        "localidad":  "De la Virgen y Turistica"
+                    },
+                    {
+                        "barrio":  "ARMENIA",
+                        "ucg":  "9",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "OLAYA HERRERA (COM 5)",
+                        "ucg":  "5",
+                        "localidad":  "De la Virgen y Turistica"
+                    },
+                    {
+                        "barrio":  "SIETE DE AGOSTO",
+                        "ucg":  "3",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "NUEVE DE ABRIL",
+                        "ucg":  "9",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "LAS GAVIOTAS",
+                        "ucg":  "7",
+                        "localidad":  "De la Virgen y Turistica"
+                    },
+                    {
+                        "barrio":  "CHIQUINQUIRA",
+                        "ucg":  "5",
+                        "localidad":  "De la Virgen y Turistica"
+                    },
+                    {
+                        "barrio":  "JOSE ANTONIO GALAN",
+                        "ucg":  "9",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "PIEDRA DE BOLIVAR",
+                        "ucg":  "9",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "JUNIN",
+                        "ucg":  "9",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "TESCA",
+                        "ucg":  "5",
+                        "localidad":  "De la Virgen y Turistica"
+                    },
+                    {
+                        "barrio":  "REPUBLICA DEL CARIBE",
+                        "ucg":  "2",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "PETARE",
+                        "ucg":  "2",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "DANIEL LEMAITRE",
+                        "ucg":  "3",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "PABLO VI - II",
+                        "ucg":  "2",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "PEDRO SALAZAR",
+                        "ucg":  "2",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "CANAPOTE",
+                        "ucg":  "3",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "SANTA MARIA",
+                        "ucg":  "3",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "LA MARIA",
+                        "ucg":  "4",
+                        "localidad":  "De la Virgen y Turistica"
+                    },
+                    {
+                        "barrio":  "SAN FRANCISCO",
+                        "ucg":  "3",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "SAN BERNARDO",
+                        "ucg":  "3",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "PARAISO II",
+                        "ucg":  "2",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "CRESPO",
+                        "ucg":  "1",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "LA PAZ",
+                        "ucg":  "2",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "PALESTINA",
+                        "ucg":  "2",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "MARTINEZ MARTELO",
+                        "ucg":  "9",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "BRUSELAS",
+                        "ucg":  "9",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "JUAN XXIII",
+                        "ucg":  "9",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "EL PRADO",
+                        "ucg":  "9",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "ALCIBIA",
+                        "ucg":  "4",
+                        "localidad":  "De la Virgen y Turistica"
+                    },
+                    {
+                        "barrio":  "LA CANDELARIA",
+                        "ucg":  "4",
+                        "localidad":  "De la Virgen y Turistica"
+                    },
+                    {
+                        "barrio":  "LA ESPERANZA",
+                        "ucg":  "4",
+                        "localidad":  "De la Virgen y Turistica"
+                    },
+                    {
+                        "barrio":  "CHAMBACÚ",
+                        "ucg":  "1",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "LOMA FRESCA",
+                        "ucg":  "2",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "EL CABRERO",
+                        "ucg":  "1",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "PABLO VI - I",
+                        "ucg":  "2",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "MARBELLA",
+                        "ucg":  "1",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "LOS COMUNEROS",
+                        "ucg":  "2",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "SAN PEDRO Y LIBERTAD",
+                        "ucg":  "2",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "CENTRO",
+                        "ucg":  "1",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "LO AMADOR",
+                        "ucg":  "2",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "NARIÑO",
+                        "ucg":  "2",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "ESPINAL",
+                        "ucg":  "2",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "LA MATUNA",
+                        "ucg":  "1",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "TORICES",
+                        "ucg":  "2",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "SAN DIEGO",
+                        "ucg":  "1",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "BARRIO CHINO",
+                        "ucg":  "9",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "MANGA",
+                        "ucg":  "1",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "PIE DE LA POPA",
+                        "ucg":  "1",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "LA QUINTA",
+                        "ucg":  "4",
+                        "localidad":  "De la Virgen y Turistica"
+                    },
+                    {
+                        "barrio":  "PIE DEL CERRO",
+                        "ucg":  "2",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "CERRO DE LA POPA",
+                        "ucg":  "2",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "GETSEMANI",
+                        "ucg":  "1",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "CHIPRE",
+                        "ucg":  "7",
+                        "localidad":  "De la Virgen y Turistica"
+                    },
+                    {
+                        "barrio":  "TACARIGUA",
+                        "ucg":  "8",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "LA FLORESTA",
+                        "ucg":  "7",
+                        "localidad":  "De la Virgen y Turistica"
+                    },
+                    {
+                        "barrio":  "LOS ANGELES",
+                        "ucg":  "8",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "LAS DELICIAS",
+                        "ucg":  "8",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "SAN ANTONIO",
+                        "ucg":  "7",
+                        "localidad":  "De la Virgen y Turistica"
+                    },
+                    {
+                        "barrio":  "VILLA SANDRA",
+                        "ucg":  "8",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "CAMAGÜEY",
+                        "ucg":  "8",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "EL CARMELO",
+                        "ucg":  "12",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "EL MILAGRO",
+                        "ucg":  "12",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "BLAS DE LEZO",
+                        "ucg":  "12",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "HENEQUEN",
+                        "ucg":  "15",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "POLICARPA",
+                        "ucg":  "11",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "LA CENTRAL",
+                        "ucg":  "12",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "BUENOS AIRES",
+                        "ucg":  "8",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "LOS CARACOLES",
+                        "ucg":  "12",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "EL COUNTRY",
+                        "ucg":  "8",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "LA TRONCAL",
+                        "ucg":  "8",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "CALAMARES",
+                        "ucg":  "8",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "LA CAMPIÑA",
+                        "ucg":  "8",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "ESCALLON VILLA",
+                        "ucg":  "8",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "LOS EJECUTIVOS",
+                        "ucg":  "8",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "ANTONIO JOSE DE SUCRE",
+                        "ucg":  "11",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "VEINTE DE JULIO SUR",
+                        "ucg":  "11",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "LUIS CARLOS GALAN",
+                        "ucg":  "15",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "ALMIRANTE COLON",
+                        "ucg":  "12",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "LOS CORALES",
+                        "ucg":  "12",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "VISTA HERMOSA",
+                        "ucg":  "15",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "EL CAMPESTRE",
+                        "ucg":  "12",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "ARROZ BARATO",
+                        "ucg":  "11",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "CERRO ALBORNOZ",
+                        "ucg":  "11",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "PUERTA DE HIERRO",
+                        "ucg":  "11",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "VILLA ROSA",
+                        "ucg":  "11",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "VILLA BARRAZA",
+                        "ucg":  "11",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "SAN PEDRO MARTIR",
+                        "ucg":  "15",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "EL LIBERTADOR",
+                        "ucg":  "11",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "EL LAGUITO",
+                        "ucg":  "1",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "ZARAGOCILLA",
+                        "ucg":  "8",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "BOSQUECITO",
+                        "ucg":  "10",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "NUEVA GRANADA",
+                        "ucg":  "9",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "BOCAGRANDE",
+                        "ucg":  "1",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "PARAGUAY",
+                        "ucg":  "9",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "LAS BRISAS",
+                        "ucg":  "9",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "NUEVO BOSQUE",
+                        "ucg":  "10",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "ALTO BOSQUE",
+                        "ucg":  "10",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "MIRADOR DEL NUEVO BOSQUE",
+                        "ucg":  "10",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "CASTILLOGRANDE",
+                        "ucg":  "1",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "ALTOS DE SAN ISIDRO",
+                        "ucg":  "10",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "REPUBLICA DE CHILE",
+                        "ucg":  "10",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "LOS CERROS",
+                        "ucg":  "10",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "MAMONAL",
+                        "ucg":  "11",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "BELLAVISTA",
+                        "ucg":  "11",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "ALBORNOZ",
+                        "ucg":  "11",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "EL BOSQUE",
+                        "ucg":  "10",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "SANTA CLARA",
+                        "ucg":  "11",
+                        "localidad":  "Industrial y de la Bahia"
+                    },
+                    {
+                        "barrio":  "SAN ISIDRO",
+                        "ucg":  "10",
+                        "localidad":  "Historica y del Caribe Norte"
+                    },
+                    {
+                        "barrio":  "CEBALLOS",
+                        "ucg":  "11",
+                        "localidad":  "Industrial y de la Bahia"
+                    }
+                ]
+}

@@ -1,0 +1,52 @@
+<?php
+declare(strict_types=1);
+
+return [
+    'source' => 'MIDAS Cartagena - cache normatividad barrial',
+    'updated_on' => '2026-06-02',
+    'barrios' => [
+        'ALTO BOSQUE' => [
+            'midas_categoria_principal' => 'Residencial Tipo B',
+            'midas_categoria_principal_pct' => '88.2%',
+            'midas_categoria_secundaria' => 'Mixto 2',
+            'midas_categoria_secundaria_pct' => '11.8%',
+            'fuente_normativa' => 'MIDAS Cartagena',
+            'cartografia_oficial' => 'Capas sugeridas para consulta: PFG 5/5 Clasificacion del suelo | PFU 2/5 Tratamientos urbanisticos | PFU 5/5 Usos del suelo',
+            'clasificacion_suelo' => 'Suelo urbano',
+            'clasificacion_suelo_capa' => 'PFG 5/5 Clasificacion del suelo',
+            'clasificacion_suelo_fuente_url' => 'https://seguimientopot.cartagena.gov.co/normativa/pfg55clasificacion-del-suelo-909',
+            'clasificacion_suelo_evidencia_url' => '',
+            'clasificacion_suelo_evidencia_pie' => 'Evidencia cartografica de clasificacion del suelo del barrio.',
+            'tratamiento_urbanistico' => 'Renovacion urbana',
+            'area_actividad' => 'Area de actividad mixta',
+            'restricciones_sectoriales' => 'Sector con tratamiento de renovacion urbana; actuaciones urbanisticas de mayor escala pueden requerir desarrollo mediante plan parcial',
+        ],
+        'MAMONAL' => [
+            'midas_categoria_principal' => 'Mixto 4',
+            'midas_categoria_principal_pct' => '84.5%',
+            'midas_categoria_secundaria' => 'Residencial Tipo A',
+            'midas_categoria_secundaria_pct' => '13.7%',
+            'fuente_normativa' => 'MIDAS Cartagena',
+            'cartografia_oficial' => 'Capas sugeridas para consulta: PFG 5/5 Clasificacion del suelo | PFU 2/5 Tratamientos urbanisticos | PFU 5/5 Usos del suelo',
+            'clasificacion_suelo' => 'Suelo urbano',
+            'clasificacion_suelo_capa' => 'PFG 5/5 Clasificacion del suelo',
+            'clasificacion_suelo_fuente_url' => 'https://seguimientopot.cartagena.gov.co/normativa/pfg55clasificacion-del-suelo-909',
+            'clasificacion_suelo_evidencia_url' => '',
+            'clasificacion_suelo_evidencia_pie' => 'Evidencia cartografica de clasificacion del suelo del barrio Mamonal.',
+            'clasificacion_suelo_color' => '#4f86c6',
+            'clasificacion_suelo_leyenda' => 'Suelo urbano',
+            'midas_infografia_fuente_url' => 'https://midas.cartagena.gov.co/Content/Switcher',
+            'midas_infografia_resumen' => 'Infografia MIDAS de uso del suelo para Mamonal: Mixto 4 84.5%, Residencial Tipo A 13.7%, Mixto 2 1.8% y Residencial Tipo B 0.1%.',
+            'midas_infografia_items' => [
+                ['categoria' => 'Mixto 4', 'porcentaje' => '84.5%', 'color' => '#35c05a', 'lectura' => 'Predominio claro del uso mixto de perfil industrial-comercial.'],
+                ['categoria' => 'Residencial Tipo A', 'porcentaje' => '13.7%', 'color' => '#65cf7d', 'lectura' => 'Presencia residencial secundaria dentro del sector.'],
+                ['categoria' => 'Mixto 2', 'porcentaje' => '1.8%', 'color' => '#0ea74b', 'lectura' => 'Participacion menor de uso mixto complementario.'],
+                ['categoria' => 'Residencial Tipo B', 'porcentaje' => '0.1%', 'color' => '#a8e2b1', 'lectura' => 'Participacion marginal.'],
+            ],
+            'tratamiento_urbanistico' => 'Pendiente de validar',
+            'area_actividad' => 'Area de actividad especializada',
+            'restricciones_sectoriales' => 'La lectura sectorial de Mamonal debe manejarse con control de compatibilidad por mezcla industrial-comercial, influencia portuaria/logistica y presencia residencial secundaria. Cualquier aplicacion predial exige validacion puntual de impactos, accesibilidad operativa y relacion con usos colindantes.',
+            'soporte_normativo_sector' => 'Para el barrio Mamonal, la base MIDAS de uso del suelo evidencia predominio de Mixto 4 (84.5%), seguido de Residencial Tipo A (13.7%), Mixto 2 (1.8%) y Residencial Tipo B (0.1%). Esta mezcla soporta una lectura sectorial de caracter mixto con fuerte componente industrial-comercial y presencia residencial secundaria.',
+        ],
+    ],
+];

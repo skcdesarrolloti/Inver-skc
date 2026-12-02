@@ -1,0 +1,47 @@
+[
+    {
+        "draft_key": "CAPH-ZFLC-20140829-3760",
+        "nombre_copropiedad": "Copropiedad Zona Franca de La Candelaria",
+        "tipologia": "bodegas",
+        "ciudad_municipio": "Cartagena de Indias",
+        "updated_at": "2026-06-10 14:05:00",
+        "created_at": "2026-06-10 13:15:00",
+        "usuario_id": 0,
+        "payload": {
+            "tipologia": "bodegas",
+            "campos": {
+                "nombre_copropiedad": "Copropiedad Zona Franca de La Candelaria",
+                "fuente_documental": "Escritura publica 3760 del 29/08/2014 con OCR extraido del PDF 2014 AGOSTO 29 3760 COLOR.pdf y contraste con bloque preliminar 01.",
+                "matricula_matriz": "060-239752",
+                "escritura_reforma": "Escritura publica 3760 del 29/08/2014, Notaria Segunda de Cartagena.",
+                "ciudad_municipio": "Cartagena de Indias",
+                "direccion_referencia": "Lote 19-L, kilometro 9 del sector Mamonal, sector Cospique, Cartagena de Indias, Bolivar.",
+                "tipo_propiedad_horizontal": "Desarrollo industrial e inmobiliario integrado en parque industrial cerrado sujeto al regimen de propiedad horizontal y a reglas de zona franca.",
+                "numero_edificios": "La unidad territorial analizada corresponde inicialmente a la manzana K-L. El acto de 2014 desengloba el Lote 19-L en dos lotes resultantes: Lote L y Lote K. El numero total consolidado de naves o bloques del conjunto general requiere completar anexos y cuadros de lotes.",
+                "numero_unidades": "En este bloque se confirma el desenglobe de una unidad matriz en dos lotes resultantes: Lote L y Lote K. El reglamento general de la copropiedad comprende multiples lotes privados adicionales que deben consolidarse con los bloques siguientes.",
+                "mezcla_usos": "Uso dominante industrial y logistico dentro de zona franca permanente, con bodegas, industrias, almacenamiento, distribucion, servicios industriales, servicios complementarios y operaciones sujetas a control aduanero.",
+                "mezcla_unidades": "Predominan lotes y unidades privadas para bodegas e industria. El reglamento tambien contempla usuarios industriales de bienes, industriales de servicios, comerciales y desarrollos complementarios sometidos al reglamento general.",
+                "numero_parqueaderos": "El reglamento menciona parqueaderos y vias de acceso, pero no deja en el OCR un cuadro limpio de capacidad total. Dato por validar.",
+                "ubicacion_unidad": "La lectura de ubicacion debe hacerse por lote o bodega especifica. En este bloque se identifica que el Lote 19-L se ubica en la manzana K-L de la Zona Franca La Candelaria y colinda con Calle del Puerto, Avenida Primera, Calle Ronda del Este y Paseo Canal.",
+                "dotacion_comunal": "Vias pavimentadas, ducteria para servicio de agua cruda, energia electrica, conexiones telefonicas, fibra optica, internet, gas natural, porteria con vigilancia privada, zonas de servicios generales, oficina de administracion y areas para control e inspeccion aduanera.",
+                "circulaciones": "El reglamento preve circulacion interna vehicular y peatonal, con vias comunes y control operacional. Para la manzana K-L se identifican como referentes urbanos la Calle del Puerto, Avenida Primera, Calle Ronda del Este y Paseo Canal.",
+                "muelles": "El OCR no entrega un inventario unificado de muelles comunales. El reglamento exige resolver cargue y descargue al interior de cada lote con soporte operativo propio.",
+                "patios_maniobra": "Cada lote debe destinar una zona de maniobra con dimensiones minimas de 17.50 x 17.50 metros para cargue, descargue y estacionamientos operativos.",
+                "especificacion_tecnica": "El bloque preliminar confirma parametros propios de bodega industrial en zona franca: frente minimo 17.50 m, fondo minimo 60.05 m, altura segun el diseno de la industria, posibilidad de edificios de varios pisos con reglamento propio en ciertos casos, y desarrollo con condicionantes de mezzanine, ocupacion y compatibilidad industrial.",
+                "seguridad_control": "Porteria con vigilancia privada, coordinacion con seguridad de zona franca, control de acceso administrado por la copropiedad y por el usuario operador, y obligaciones reforzadas de control sobre ingreso, salida y trazabilidad de mercancias.",
+                "cargue_descargue": "Se prohibe la utilizacion de las vias comunes para cargue, descargue, estacionamiento o deposito de materiales. La operacion debe resolverse dentro del lote adecuado y bajo condiciones de control propias del regimen de zona franca.",
+                "eficiencia_planta": "La configuracion por lotes industriales, junto con la facultad de desenglobar y englobar para desarrollo de proyectos, brinda flexibilidad para implantacion de bodegas, industrias, almacenamiento y desarrollos por etapas, sujeto a aprobacion tecnica y al reglamento general.",
+                "restricciones_operativas": "Subdivisiones con minimos de frente 17.50 m y fondo 60.05 m; posibilidad de edificios de varios pisos con reglamento propio en ciertos supuestos; ocupacion maxima del lote y parametros de aislamiento por validar en texto definitivo; prohibicion de usar vias comunes para maniobra y deposito; obligaciones de control aduanero, seguridad industrial y manejo de materiales restringidos dentro de la zona franca.",
+                "estado_zonas_comunes": "El reglamento describe una infraestructura industrial formal y administrada, pero el OCR no aporta una calificacion directa de conservacion. Requiere validacion con visita y registro fotografico.",
+                "lectura_valuatoria": "La copropiedad muestra una vocacion logistica e industrial clara, reforzada por su condicion de zona franca permanente y por un reglamento que mezcla propiedad horizontal, control operacional y disciplina aduanera. Esto favorece activos compatibles con almacenamiento, industria liviana, distribucion y soporte logistico, pero exige leer cada lote o bodega junto con sus restricciones de uso, maniobra, acceso y cumplimiento regulatorio.",
+                "observaciones_extraccion": "Ficha refinada con el bloque preliminar 01. Este bloque confirma la escritura 3760 de 2014, la matricula 060-239752, el desenglobe del Lote 19-L en Lote L y Lote K, la constitucion base de la copropiedad mediante escritura 02552 del 27/09/1995 y la naturaleza industrial-inmobiliaria del conjunto. Aun faltan por consolidar coeficientes, cuadros completos de lotes, areas exactas depuradas y parametros finales de ocupacion/aislamiento contra el PDF original y los siguientes bloques."
+            },
+            "matrices": [],
+            "origen": {
+                "archivo": "c:/Users/skcge/Downloads/2014_AGOSTO_29_3760_BLOQUE_01_TXT_PRELIMINAR.txt",
+                "tipo_fuente": "ocr_preliminar_bloqueado",
+                "fecha_carga": "2026-06-10 14:05:00"
+            }
+        }
+    }
+]

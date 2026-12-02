@@ -1,0 +1,25 @@
+# Reglas de rsync para el despliegue (ver .github/workflows/deploy.yml).
+# Lo excluido aqui nunca se sube ni se sobrescribe en el servidor.
+
+# Solo desarrollo
+- /.git/
+- /.github/
+- /.gitignore
+- /.gitattributes
+- /tests/
+- /tools/
+- /docs/
+- /phpunit.xml
+- /README.md
+
+# Propio de cada entorno: credenciales, logs y archivos subidos por usuarios
+- /config/local.php
+- /storage/logs/*
+- /assets/uploads/
+
+# De uploads/ solo viaja el catalogo de tipologias IGAC (dato de referencia)
++ /uploads/
++ /uploads/valuatoria/
++ /uploads/valuatoria/igac_tipologias/***
+- /uploads/valuatoria/*
+- /uploads/*

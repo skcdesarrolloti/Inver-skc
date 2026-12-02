@@ -1,0 +1,11 @@
+Titulo,Valor
+Archivo de Analisis,Modulo Valuatoria - Avaluos Urbanos vs Resolucion 620 de 2026 (IGAC)
+Fecha del Analisis,2026-08-03
+Norma Vigente Anterior,Resolucion 620 de 2008 (modificada por Res. 898 de 2014)
+Norma Vigente Nueva,Resolucion 620 de 2026 (IGAC) - sustituye a 620/2008 y 898/2014
+Alcance del Analisis,Modulo de avaluos urbanos: definicion de sujeto, comparables, valoracion cualitativa y catalogos JSON
+Archivos Analizados,views/valuatoria/definicion_sujeto_comparables.php; views/valuatoria/avaluos_urbanos.php; views/valuatoria/valoracion_cualitativa.php; config/valuatoria_urbana_schema.json; config/sispac_capitulos.json
+Conclusion Principal,El modulo NO es incompatible con la R 620/2026 pero REQUIERE actualizacion de catalogos,hojas y formulas
+Tipo de Entregable,Documento para revision y toma de decisiones (no se implementaron cambios)
+Accion Sugerida,Comenzar por items 1-3 (rojos: criticos) antes de deploy
+Archivos Generados,00_indice_y_contexto.csv; 01_comparacion_estado_actual.csv; 02_brechas_y_impacto.csv; 03_recomendaciones_priorizadas.csv; 04_checklist_ejecutivo.csv

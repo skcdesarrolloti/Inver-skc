@@ -1,0 +1,21 @@
+Options -Indexes
+
+RewriteEngine On
+
+# --- Seguridad -------------------------------------------------------------
+# Solo index.php y assets/ deben ser alcanzables desde el navegador.
+
+# Codigo, configuracion, dependencias y herramientas internas.
+RewriteRule ^(bin|config|controllers|database|docs|helpers|models|src|storage|tests|tools|vendor|views)(/|$) - [F,L,NC]
+
+# Archivos ocultos (.git, .github, .gitignore...) y metadatos del proyecto.
+RewriteRule (^|/)\.(?!well-known/) - [F,L]
+RewriteRule ^(composer\.(json|lock)|phpunit\.xml|README\.md)$ - [F,L,NC]
+
+# Nunca ejecutar scripts dentro de las carpetas de archivos subidos.
+RewriteRule ^(assets/)?uploads/.*\.(php\d?|phtml|phar|pl|py|cgi|sh)$ - [F,L,NC]
+
+# --- Compatibilidad con URLs antiguas ---------------------------------------
+RewriteRule ^(login|logout|dashboard)\.php$ index.php?ruta=$1 [L,QSA]
+RewriteRule ^proyectos/?$ index.php?ruta=proyectos [L,QSA]
+RewriteRule ^proyectos/(form|show|config|store|calcular|residual)/?$ index.php?ruta=proyectos-$1 [L,QSA]

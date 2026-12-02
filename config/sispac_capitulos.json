@@ -1,0 +1,438 @@
+{
+  "fuente": "Revista SISPAC (Sistema de Informacion Sismografica y de Precios de Analisis de Construccion) - DANE Colombia. Tablas de porcentajes de incidencia por capitulo dentro del costo directo. Tipos complementarios (VIS, VIP, Comercial, Bodega, Mezanine, Parqueos) tomados de la guia de costos directos por m2 ISPAL / Construdata.",
+  "uso": "Estos porcentajes son pesos para calcular el % efectivo de ejecucion o de detrimento de una construccion. Formula: %_efectivo = SUM(sispac_pct * estado_capitulo) / SUM(sispac_pct_incluidos).",
+  "edificaciones": {
+    "unifamiliar": {
+      "label": "Unifamiliar",
+      "descripcion": "Edificacion residencial de una sola unidad habitacional por lote, destinada a una familia. Tipologia tipica de zonas urbanas y suburbanas, con estructura en muros de bloque de cemento o concreto y altura maxima de 2 pisos. Referencia ISPAL: codigos 125 (Medio), 126 (Bajo) y 127 (Bajo sin Acabados) - Unifamiliares en Conjunto.",
+      "niveles": {
+        "medio_alto": {
+          "label": "Medio Alto",
+          "orden": 1,
+          "descripcion": "Estructura de muros de bloque de cemento. Altura: 2 pisos, area de 72 M2 en promedio, lote de seis metros de frente, con tres alcobas, dos banos, bano auxiliar, cocina y patio. Acabados totales y closets. (Ref. ISPAL 125 - Medio)."
+        },
+        "medio_medio": {
+          "label": "Medio",
+          "orden": 2,
+          "descripcion": "Vivienda unifamiliar de nivel medio, equivalente al patron descrito para 125 - Medio. Acabados totales, closets, tres alcobas, dos banos, bano auxiliar, cocina y patio. Area aproximada 72 M2 en 2 pisos."
+        },
+        "medio_bajo": {
+          "label": "Medio Bajo",
+          "orden": 3,
+          "descripcion": "Estructura de muros de bloque de cemento. Altura: 2 pisos, area de 60 M2 en promedio, lote de seis metros de frente, con tres alcobas, dos banos, cocina y patio. Acabados parciales y closet. (Ref. ISPAL 126 - Bajo)."
+        },
+        "eco_acabados": {
+          "label": "Economico con Acabados",
+          "orden": 4,
+          "descripcion": "Vivienda unifamiliar economica equivalente al patron 126 - Bajo. Acabados parciales y closet, area aproximada 60 M2, dos pisos, muros de bloque de cemento, tres alcobas, dos banos, cocina y patio."
+        },
+        "eco_sin_acabados": {
+          "label": "Economico sin Acabados",
+          "orden": 5,
+          "descripcion": "Estructura de muros de bloque de cemento. Altura: 2 pisos, area de 60 M2 en promedio, lote de seis metros de frente, con tres alcobas, dos banos, cocina y patio. Zonas humedas con piso y enchapes, sin closets ni puertas. (Ref. ISPAL 127 - Bajo sin Acabados)."
+        }
+      },
+      "capitulos": [
+        { "codigo": 1,  "nombre": "Preliminares",          "porcentajes": { "medio_alto": 2.66, "medio_medio": 2.45, "medio_bajo": 3.07, "eco_acabados": 2.99, "eco_sin_acabados": 3.18 } },
+        { "codigo": 2,  "nombre": "Cimentaciones",         "porcentajes": { "medio_alto": 2.17, "medio_medio": 2.11, "medio_bajo": 2.64, "eco_acabados": 5.57, "eco_sin_acabados": 3.17 } },
+        { "codigo": 3,  "nombre": "Ins. Subterraneas",     "porcentajes": { "medio_alto": 0.46, "medio_medio": 0.53, "medio_bajo": 0.66, "eco_acabados": 1.40, "eco_sin_acabados": 0.74 } },
+        { "codigo": 4,  "nombre": "Mamposterias",          "porcentajes": { "medio_alto": 8.07, "medio_medio": 7.81, "medio_bajo": 9.77, "eco_acabados": 11.21, "eco_sin_acabados": 11.92 } },
+        { "codigo": 5,  "nombre": "Pañetes",               "porcentajes": { "medio_alto": 5.07, "medio_medio": 4.39, "medio_bajo": 3.00, "eco_acabados": 4.72, "eco_sin_acabados": 4.82 } },
+        { "codigo": 6,  "nombre": "Estructuras",           "porcentajes": { "medio_alto": 19.35, "medio_medio": 18.83, "medio_bajo": 23.55, "eco_acabados": 6.08, "eco_sin_acabados": 5.92 } },
+        { "codigo": 7,  "nombre": "Cubiertas",             "porcentajes": { "medio_alto": 7.92, "medio_medio": 7.51, "medio_bajo": 7.46, "eco_acabados": 5.58, "eco_sin_acabados": 5.27 } },
+        { "codigo": 8,  "nombre": "Pisos",                 "porcentajes": { "medio_alto": 6.35, "medio_medio": 6.17, "medio_bajo": 1.75, "eco_acabados": 3.41, "eco_sin_acabados": 2.97 } },
+        { "codigo": 9,  "nombre": "Enchapes",              "porcentajes": { "medio_alto": 2.01, "medio_medio": 1.53, "medio_bajo": 0.57, "eco_acabados": 1.21, "eco_sin_acabados": 0.86 } },
+        { "codigo": 10, "nombre": "Ins. Hidraulicas",      "porcentajes": { "medio_alto": 2.39, "medio_medio": 2.59, "medio_bajo": 3.24, "eco_acabados": 4.24, "eco_sin_acabados": 4.15 } },
+        { "codigo": 11, "nombre": "Ins. Electricas",       "porcentajes": { "medio_alto": 4.54, "medio_medio": 5.20, "medio_bajo": 5.83, "eco_acabados": 8.14, "eco_sin_acabados": 8.66 } },
+        { "codigo": 12, "nombre": "Ap. Sanitarios",        "porcentajes": { "medio_alto": 2.41, "medio_medio": 1.84, "medio_bajo": 1.15, "eco_acabados": 2.43, "eco_sin_acabados": 2.58 } },
+        { "codigo": 13, "nombre": "Carp. Madera",          "porcentajes": { "medio_alto": 4.10, "medio_medio": 3.03, "medio_bajo": 1.77, "eco_acabados": 3.73, "eco_sin_acabados": 3.97 } },
+        { "codigo": 14, "nombre": "Cerrajerias",           "porcentajes": { "medio_alto": 0.38, "medio_medio": 0.44, "medio_bajo": 0.26, "eco_acabados": 0.56, "eco_sin_acabados": 0.59 } },
+        { "codigo": 15, "nombre": "Carp. Metalica",        "porcentajes": { "medio_alto": 3.25, "medio_medio": 2.47, "medio_bajo": 3.05, "eco_acabados": 3.86, "eco_sin_acabados": 4.10 } },
+        { "codigo": 16, "nombre": "Equipos",               "porcentajes": { "medio_alto": 2.04, "medio_medio": 2.34, "medio_bajo": 0.15, "eco_acabados": 0.31, "eco_sin_acabados": 0.33 } },
+        { "codigo": 20, "nombre": "Acabados",              "porcentajes": { "medio_alto": 6.93, "medio_medio": 7.95, "medio_bajo": 3.56, "eco_acabados": 4.53, "eco_sin_acabados": 4.82 } },
+        { "codigo": 22, "nombre": "Eq. Admon Obra",        "porcentajes": { "medio_alto": 19.90, "medio_medio": 22.79, "medio_bajo": 28.51, "eco_acabados": 30.04, "eco_sin_acabados": 31.94 } }
+      ]
+    },
+    "multifamiliar": {
+      "label": "Multifamiliar",
+      "descripcion": "Edificacion residencial de varias unidades habitacionales (apartamentos) en una misma estructura, tipica de zonas urbanas. Estructura en concreto reforzado, mamposteria estructural o sistema mixto, altura entre 3 y 12 pisos. Referencia ISPAL: codigos 115 (Medio-Alto), 116 (Medio-Medio), 117 (Medio-Bajo), 118 (Economico), 119 (Economico sin Acabados), 120 (Mamposteria Concreto) y 121 (Mamposteria Concreto sin Acabados).",
+      "niveles": {
+        "medio_alto": {
+          "label": "Medio Alto",
+          "orden": 1,
+          "descripcion": "Estructura tipica de concreto. Altura: 5-8 pisos. Apartamentos de 50 M2 en promedio, con tres alcobas, dos banos, alcoba de servicio con bano, cocina y labores. Acabados totales y closets. (Ref. ISPAL 115 - Medio Alto)."
+        },
+        "medio_medio": {
+          "label": "Medio",
+          "orden": 2,
+          "descripcion": "Estructura tipica de concreto. Altura: 5-8 pisos. Apartamentos de 70 M2 en promedio, con tres alcobas, dos banos, alcoba de servicio con bano, cocina y labores. Acabados totales y closets. (Ref. ISPAL 116 - Medio)."
+        },
+        "medio_bajo": {
+          "label": "Medio Bajo",
+          "orden": 3,
+          "descripcion": "Estructura tipica de concreto. Altura: 5-8 pisos, apartamentos de 70 M2 en promedio, con tres alcobas, dos banos, alcoba de servicio con bano, cocina y labores. Acabados totales y closets. (Ref. ISPAL 117 - Medio Bajo)."
+        },
+        "eco_acabados": {
+          "label": "Economico con Acabados",
+          "orden": 4,
+          "descripcion": "Estructura tipica de concreto, cubierta en asbesto cemento. Altura: 5-8 pisos. Apartamentos de 54 M2 en promedio, con tres alcobas, dos banos, cocina y labores. Acabados parciales y closet en una alcoba. (Ref. ISPAL 118 - Economico)."
+        },
+        "eco_sin_acabados": {
+          "label": "Economico sin Acabados",
+          "orden": 5,
+          "descripcion": "Estructura tipica de concreto, cubierta en asbesto cemento. Altura: 5-8 pisos. Apartamentos de 54 M2 en promedio, con tres alcobas, dos banos, cocina y labores. Zonas humedas con piso y enchapes. Sin closets ni puertas. (Ref. ISPAL 119 - Economico sin Acabados)."
+        },
+        "m_estr_acabados": {
+          "label": "Medio Estructural con Acabados",
+          "orden": 6,
+          "descripcion": "Mamposteria estructural en concreto, cubierta en asbesto cemento. Altura: 5-8 pisos, apartamentos de 50 M2 en promedio, con tres alcobas, dos banos, cocina y labores. Acabados parciales con piso y enchapes. Con closet y puertas. (Ref. ISPAL 120 - Mamposteria Concreto)."
+        },
+        "m_estr_sin_acabados": {
+          "label": "Medio Estructural sin Acabados",
+          "orden": 7,
+          "descripcion": "Mamposteria estructural en concreto, cubierta en asbesto cemento. Altura: 5-8 pisos, apartamentos de 50 M2 en promedio, con tres alcobas, dos banos, cocina y labores. Acabados parciales en zonas humedas. (Ref. ISPAL 121 - Mamposteria Concreto sin Acabados)."
+        }
+      },
+      "capitulos": [
+        { "codigo": 1,  "nombre": "Preliminares",        "porcentajes": { "medio_alto": 2.51, "medio_medio": 2.32, "medio_bajo": 2.22, "eco_acabados": 1.99, "eco_sin_acabados": 2.16, "m_estr_acabados": 2.46, "m_estr_sin_acabados": 2.73 } },
+        { "codigo": 2,  "nombre": "Cimentaciones",       "porcentajes": { "medio_alto": 0.00, "medio_medio": 0.00, "medio_bajo": 0.00, "eco_acabados": 0.00, "eco_sin_acabados": 0.00, "m_estr_acabados": 0.00, "m_estr_sin_acabados": 0.00 } },
+        { "codigo": 3,  "nombre": "Ins. Subterraneas",   "porcentajes": { "medio_alto": 0.00, "medio_medio": 0.00, "medio_bajo": 0.00, "eco_acabados": 0.00, "eco_sin_acabados": 0.00, "m_estr_acabados": 0.00, "m_estr_sin_acabados": 0.00 } },
+        { "codigo": 4,  "nombre": "Mamposterias",        "porcentajes": { "medio_alto": 3.06, "medio_medio": 3.35, "medio_bajo": 3.69, "eco_acabados": 4.11, "eco_sin_acabados": 4.44, "m_estr_acabados": 0.00, "m_estr_sin_acabados": 0.00 } },
+        { "codigo": 5,  "nombre": "Pañetes",             "porcentajes": { "medio_alto": 2.81, "medio_medio": 3.11, "medio_bajo": 3.09, "eco_acabados": 3.47, "eco_sin_acabados": 3.76, "m_estr_acabados": 1.60, "m_estr_sin_acabados": 1.77 } },
+        { "codigo": 6,  "nombre": "Estructuras",         "porcentajes": { "medio_alto": 38.36, "medio_medio": 37.51, "medio_bajo": 30.63, "eco_acabados": 33.80, "eco_sin_acabados": 36.57, "m_estr_acabados": 27.66, "m_estr_sin_acabados": 30.60 } },
+        { "codigo": 7,  "nombre": "Cubiertas",           "porcentajes": { "medio_alto": 3.12, "medio_medio": 3.42, "medio_bajo": 4.74, "eco_acabados": 4.75, "eco_sin_acabados": 3.13, "m_estr_acabados": 2.68, "m_estr_sin_acabados": 2.96 } },
+        { "codigo": 8,  "nombre": "Pisos",               "porcentajes": { "medio_alto": 4.02, "medio_medio": 3.92, "medio_bajo": 7.36, "eco_acabados": 4.36, "eco_sin_acabados": 0.95, "m_estr_acabados": 5.38, "m_estr_sin_acabados": 1.21 } },
+        { "codigo": 9,  "nombre": "Enchapes",            "porcentajes": { "medio_alto": 1.71, "medio_medio": 1.65, "medio_bajo": 1.54, "eco_acabados": 1.22, "eco_sin_acabados": 1.32, "m_estr_acabados": 1.51, "m_estr_sin_acabados": 1.67 } },
+        { "codigo": 10, "nombre": "Ins. Hidraulicas",    "porcentajes": { "medio_alto": 1.56, "medio_medio": 1.59, "medio_bajo": 1.64, "eco_acabados": 1.99, "eco_sin_acabados": 2.15, "m_estr_acabados": 2.44, "m_estr_sin_acabados": 2.70 } },
+        { "codigo": 11, "nombre": "Ins. Electricas",     "porcentajes": { "medio_alto": 3.76, "medio_medio": 3.69, "medio_bajo": 4.20, "eco_acabados": 4.89, "eco_sin_acabados": 5.29, "m_estr_acabados": 6.04, "m_estr_sin_acabados": 6.68 } },
+        { "codigo": 12, "nombre": "Ap. Sanitarios",      "porcentajes": { "medio_alto": 1.16, "medio_medio": 1.51, "medio_bajo": 1.39, "eco_acabados": 1.29, "eco_sin_acabados": 1.34, "m_estr_acabados": 1.54, "m_estr_sin_acabados": 1.70 } },
+        { "codigo": 13, "nombre": "Carp. Madera",        "porcentajes": { "medio_alto": 3.16, "medio_medio": 3.33, "medio_bajo": 3.63, "eco_acabados": 3.42, "eco_sin_acabados": 1.34, "m_estr_acabados": 4.55, "m_estr_sin_acabados": 1.69 } },
+        { "codigo": 14, "nombre": "Cerrajerias",         "porcentajes": { "medio_alto": 0.17, "medio_medio": 0.19, "medio_bajo": 0.24, "eco_acabados": 0.34, "eco_sin_acabados": 0.37, "m_estr_acabados": 0.42, "m_estr_sin_acabados": 0.26 } },
+        { "codigo": 15, "nombre": "Carp. Metalica",      "porcentajes": { "medio_alto": 2.03, "medio_medio": 2.15, "medio_bajo": 2.39, "eco_acabados": 2.29, "eco_sin_acabados": 2.48, "m_estr_acabados": 2.83, "m_estr_sin_acabados": 3.13 } },
+        { "codigo": 16, "nombre": "Equipos",             "porcentajes": { "medio_alto": 3.54, "medio_medio": 4.61, "medio_bajo": 6.06, "eco_acabados": 8.51, "eco_sin_acabados": 9.20, "m_estr_acabados": 10.51, "m_estr_sin_acabados": 11.63 } },
+        { "codigo": 20, "nombre": "Acabados",            "porcentajes": { "medio_alto": 6.76, "medio_medio": 7.39, "medio_bajo": 8.13, "eco_acabados": 7.51, "eco_sin_acabados": 8.12, "m_estr_acabados": 10.52, "m_estr_sin_acabados": 9.34 } },
+        { "codigo": 22, "nombre": "Eq. Admon Obra",      "porcentajes": { "medio_alto": 22.27, "medio_medio": 20.33, "medio_bajo": 19.06, "eco_acabados": 16.06, "eco_sin_acabados": 17.37, "m_estr_acabados": 19.84, "m_estr_sin_acabados": 21.95 } }
+      ]
+    },
+    "vis_modulo_basico": {
+      "label": "VIS Modulo Basico",
+      "codigo_ispal": 128,
+      "descripcion": "Vivienda de Interes Social (VIS) en su tipologia basica. Solucion habitacional de bajo costo para poblacion de menores recursos, con areas reducidas, especificaciones estandar y acabados economicos. Altura tipica 1-3 pisos, en conjuntos multifamiliares bajo regimen de propiedad horizontal.",
+      "niveles": {
+        "default": {
+          "label": "Estandar",
+          "orden": 1,
+          "descripcion": "Tipologia estandar de Vivienda de Interes Social, area util minima legal, zonas humedas con enchape basico, cocina semi-integral, sin closet en alcobas secundarias. Costo directo optimizado con fuerte componente en estructura y administracion de obra."
+        }
+      },
+      "capitulos": [
+        { "codigo": 1,  "nombre": "Preliminares",     "porcentajes": { "default": 0  } },
+        { "codigo": 2,  "nombre": "Cimentaciones",    "porcentajes": { "default": 0  } },
+        { "codigo": 3,  "nombre": "Ins. Subterraneas","porcentajes": { "default": 0  } },
+        { "codigo": 4,  "nombre": "Mamposterias",     "porcentajes": { "default": 8  } },
+        { "codigo": 5,  "nombre": "Pañetes",          "porcentajes": { "default": 6  } },
+        { "codigo": 6,  "nombre": "Estructuras",      "porcentajes": { "default": 30 } },
+        { "codigo": 7,  "nombre": "Cubiertas",        "porcentajes": { "default": 12 } },
+        { "codigo": 8,  "nombre": "Pisos",            "porcentajes": { "default": 5  } },
+        { "codigo": 9,  "nombre": "Enchapes",         "porcentajes": { "default": 0  } },
+        { "codigo": 10, "nombre": "Ins. Hidraulicas", "porcentajes": { "default": 8  } },
+        { "codigo": 11, "nombre": "Ins. Electricas",  "porcentajes": { "default": 7  } },
+        { "codigo": 12, "nombre": "Ap. Sanitarios",   "porcentajes": { "default": 4  } },
+        { "codigo": 13, "nombre": "Carp. Madera",     "porcentajes": { "default": 4  } },
+        { "codigo": 14, "nombre": "Cerrajerias",      "porcentajes": { "default": 1  } },
+        { "codigo": 15, "nombre": "Carp. Metalica",   "porcentajes": { "default": 0  } },
+        { "codigo": 16, "nombre": "Equipos",          "porcentajes": { "default": 0  } },
+        { "codigo": 20, "nombre": "Acabados",         "porcentajes": { "default": 5  } },
+        { "codigo": 22, "nombre": "Eq. Admon Obra",   "porcentajes": { "default": 10 } }
+      ]
+    },
+    "vip": {
+      "label": "VIP",
+      "codigo_ispal": 129,
+      "descripcion": "Vivienda de Interes Prioritario (VIP). Tipologia residencial para poblacion de estratos bajos con subsidios del gobierno nacional o local. Areas funcionales, estructura en concreto, cubierta en asbesto cemento o lamina, acabados sencillos. Desarrollos en altura (5-8 pisos) o en conjuntos unifamiliares.",
+      "niveles": {
+        "default": {
+          "label": "Estandar",
+          "orden": 1,
+          "descripcion": "Tipologia VIP estandar, area util ligeramente superior al VIS basico, mejor distribucion espacial, zonas humedas con enchape, closets en alcoba principal, carpinteria metalica en puertas y ventanas."
+        }
+      },
+      "capitulos": [
+        { "codigo": 1,  "nombre": "Preliminares",     "porcentajes": { "default": 0  } },
+        { "codigo": 2,  "nombre": "Cimentaciones",    "porcentajes": { "default": 0  } },
+        { "codigo": 3,  "nombre": "Ins. Subterraneas","porcentajes": { "default": 0  } },
+        { "codigo": 4,  "nombre": "Mamposterias",     "porcentajes": { "default": 7  } },
+        { "codigo": 5,  "nombre": "Pañetes",          "porcentajes": { "default": 6  } },
+        { "codigo": 6,  "nombre": "Estructuras",      "porcentajes": { "default": 28 } },
+        { "codigo": 7,  "nombre": "Cubiertas",        "porcentajes": { "default": 10 } },
+        { "codigo": 8,  "nombre": "Pisos",            "porcentajes": { "default": 6  } },
+        { "codigo": 9,  "nombre": "Enchapes",         "porcentajes": { "default": 0  } },
+        { "codigo": 10, "nombre": "Ins. Hidraulicas", "porcentajes": { "default": 8  } },
+        { "codigo": 11, "nombre": "Ins. Electricas",  "porcentajes": { "default": 7  } },
+        { "codigo": 12, "nombre": "Ap. Sanitarios",   "porcentajes": { "default": 4  } },
+        { "codigo": 13, "nombre": "Carp. Madera",     "porcentajes": { "default": 5  } },
+        { "codigo": 14, "nombre": "Cerrajerias",      "porcentajes": { "default": 1  } },
+        { "codigo": 15, "nombre": "Carp. Metalica",   "porcentajes": { "default": 0  } },
+        { "codigo": 16, "nombre": "Equipos",          "porcentajes": { "default": 0  } },
+        { "codigo": 20, "nombre": "Acabados",         "porcentajes": { "default": 6  } },
+        { "codigo": 22, "nombre": "Eq. Admon Obra",   "porcentajes": { "default": 12 } }
+      ]
+    },
+    "edificio_comercial": {
+      "label": "Edificio Comercial",
+      "codigo_ispal": 3060,
+      "descripcion": "Edificacion destinada a actividades comerciales, oficinas o mixto. Estructura en concreto reforzado, altura 3-10 pisos, amplias areas libres para distribucion, fachadas con vidrio y acabados comerciales. Incluye locales en primer piso y oficinas en pisos superiores.",
+      "niveles": {
+        "default": {
+          "label": "Estandar",
+          "orden": 1,
+          "descripcion": "Edificio comercial tipico con planta libre, fachaleta o vidrio en fachada, pisos en porcelanato o baldosa comercial, cielo raso modular, instalaciones electricas e hidraulicas para multiples usuarios, sistema contra incendio basico, ascensor(es) segun altura."
+        }
+      },
+      "capitulos": [
+        { "codigo": 1,  "nombre": "Preliminares",     "porcentajes": { "default": 0  } },
+        { "codigo": 2,  "nombre": "Cimentaciones",    "porcentajes": { "default": 0  } },
+        { "codigo": 3,  "nombre": "Ins. Subterraneas","porcentajes": { "default": 0  } },
+        { "codigo": 4,  "nombre": "Mamposterias",     "porcentajes": { "default": 5  } },
+        { "codigo": 5,  "nombre": "Pañetes",          "porcentajes": { "default": 6  } },
+        { "codigo": 6,  "nombre": "Estructuras",      "porcentajes": { "default": 35 } },
+        { "codigo": 7,  "nombre": "Cubiertas",        "porcentajes": { "default": 5  } },
+        { "codigo": 8,  "nombre": "Pisos",            "porcentajes": { "default": 7  } },
+        { "codigo": 9,  "nombre": "Enchapes",         "porcentajes": { "default": 5  } },
+        { "codigo": 10, "nombre": "Ins. Hidraulicas", "porcentajes": { "default": 6  } },
+        { "codigo": 11, "nombre": "Ins. Electricas",  "porcentajes": { "default": 7  } },
+        { "codigo": 12, "nombre": "Ap. Sanitarios",   "porcentajes": { "default": 5  } },
+        { "codigo": 13, "nombre": "Carp. Madera",     "porcentajes": { "default": 3  } },
+        { "codigo": 14, "nombre": "Cerrajerias",      "porcentajes": { "default": 1  } },
+        { "codigo": 15, "nombre": "Carp. Metalica",   "porcentajes": { "default": 4  } },
+        { "codigo": 16, "nombre": "Equipos",          "porcentajes": { "default": 0  } },
+        { "codigo": 20, "nombre": "Acabados",         "porcentajes": { "default": 5  } },
+        { "codigo": 22, "nombre": "Eq. Admon Obra",   "porcentajes": { "default": 6  } }
+      ]
+    },
+    "bodega_t1": {
+      "label": "Bodega T1 (concreto / asbesto cemento)",
+      "codigo_ispal": 3065,
+      "descripcion": "Bodega industrial tipo 1. Estructura en concreto reforzado, cubierta en asbesto cemento sobre correas metalicas. Altura libre 6-8 metros, piso en concreto endurecido, cerramiento en mamposteria. Uso principal: almacenamiento, logistica y manufactura ligera.",
+      "niveles": {
+        "default": {
+          "label": "Estandar",
+          "orden": 1,
+          "descripcion": "Nave industrial con estructura porticada en concreto, cubierta en teja de asbesto cemento, cerramiento perimetral en bloque, piso en concreto de 3000 psi con endurecedor, portones metalicos, oficinas administrativas y baterias de banos en primer piso."
+        }
+      },
+      "capitulos": [
+        { "codigo": 1,  "nombre": "Preliminares",     "porcentajes": { "default": 0  } },
+        { "codigo": 2,  "nombre": "Cimentaciones",    "porcentajes": { "default": 0  } },
+        { "codigo": 3,  "nombre": "Ins. Subterraneas","porcentajes": { "default": 0  } },
+        { "codigo": 4,  "nombre": "Mamposterias",     "porcentajes": { "default": 12 } },
+        { "codigo": 5,  "nombre": "Pañetes",          "porcentajes": { "default": 5  } },
+        { "codigo": 6,  "nombre": "Estructuras",      "porcentajes": { "default": 30 } },
+        { "codigo": 7,  "nombre": "Cubiertas",        "porcentajes": { "default": 15 } },
+        { "codigo": 8,  "nombre": "Pisos",            "porcentajes": { "default": 12 } },
+        { "codigo": 9,  "nombre": "Enchapes",         "porcentajes": { "default": 1  } },
+        { "codigo": 10, "nombre": "Ins. Hidraulicas", "porcentajes": { "default": 4  } },
+        { "codigo": 11, "nombre": "Ins. Electricas",  "porcentajes": { "default": 4  } },
+        { "codigo": 12, "nombre": "Ap. Sanitarios",   "porcentajes": { "default": 2  } },
+        { "codigo": 13, "nombre": "Carp. Madera",     "porcentajes": { "default": 2  } },
+        { "codigo": 14, "nombre": "Cerrajerias",      "porcentajes": { "default": 1  } },
+        { "codigo": 15, "nombre": "Carp. Metalica",   "porcentajes": { "default": 2  } },
+        { "codigo": 16, "nombre": "Equipos",          "porcentajes": { "default": 0  } },
+        { "codigo": 20, "nombre": "Acabados",         "porcentajes": { "default": 3  } },
+        { "codigo": 22, "nombre": "Eq. Admon Obra",   "porcentajes": { "default": 7  } }
+      ]
+    },
+    "bodega_t2": {
+      "label": "Bodega T2 (concreto / cercha / asbesto cemento)",
+      "codigo_ispal": 3066,
+      "descripcion": "Bodega industrial tipo 2. Estructura mixta: columnas en concreto reforzado y cerchas metalicas, cubierta en asbesto cemento. Altura libre 8-10 metros, mayor luz entre apoyos. Uso: almacenamiento de gran volumen, plantas de produccion, centros de distribucion.",
+      "niveles": {
+        "default": {
+          "label": "Estandar",
+          "orden": 1,
+          "descripcion": "Nave industrial con estructura mixta: columnas en concreto reforzado y cerchas metalicas de alma llena, cubierta en asbesto cemento. Mayor componente metalico en cubiertas. Luces entre 20 y 30 metros sin columnas intermedias. Cerramiento perimetral mixto."
+        }
+      },
+      "capitulos": [
+        { "codigo": 1,  "nombre": "Preliminares",     "porcentajes": { "default": 0  } },
+        { "codigo": 2,  "nombre": "Cimentaciones",    "porcentajes": { "default": 0  } },
+        { "codigo": 3,  "nombre": "Ins. Subterraneas","porcentajes": { "default": 0  } },
+        { "codigo": 4,  "nombre": "Mamposterias",     "porcentajes": { "default": 10 } },
+        { "codigo": 5,  "nombre": "Pañetes",          "porcentajes": { "default": 5  } },
+        { "codigo": 6,  "nombre": "Estructuras",      "porcentajes": { "default": 28 } },
+        { "codigo": 7,  "nombre": "Cubiertas",        "porcentajes": { "default": 16 } },
+        { "codigo": 8,  "nombre": "Pisos",            "porcentajes": { "default": 12 } },
+        { "codigo": 9,  "nombre": "Enchapes",         "porcentajes": { "default": 1  } },
+        { "codigo": 10, "nombre": "Ins. Hidraulicas", "porcentajes": { "default": 4  } },
+        { "codigo": 11, "nombre": "Ins. Electricas",  "porcentajes": { "default": 4  } },
+        { "codigo": 12, "nombre": "Ap. Sanitarios",   "porcentajes": { "default": 2  } },
+        { "codigo": 13, "nombre": "Carp. Madera",     "porcentajes": { "default": 2  } },
+        { "codigo": 14, "nombre": "Cerrajerias",      "porcentajes": { "default": 1  } },
+        { "codigo": 15, "nombre": "Carp. Metalica",   "porcentajes": { "default": 6  } },
+        { "codigo": 16, "nombre": "Equipos",          "porcentajes": { "default": 0  } },
+        { "codigo": 20, "nombre": "Acabados",         "porcentajes": { "default": 3  } },
+        { "codigo": 22, "nombre": "Eq. Admon Obra",   "porcentajes": { "default": 6  } }
+      ]
+    },
+    "bodega_t3": {
+      "label": "Bodega T3 (concreto / cercha / lamina)",
+      "codigo_ispal": 3067,
+      "descripcion": "Bodega industrial tipo 3. Estructura en columnas de concreto con cercha metalica y cubierta en lamina galvanizada (zinc o aluminio). Mayor componente metalico en cubiertas y cerramientos. Altura libre 10+ metros, uso industrial pesado.",
+      "niveles": {
+        "default": {
+          "label": "Estandar",
+          "orden": 1,
+          "descripcion": "Nave industrial con alta proporcion metalica: cerchas, correas, cerramiento lateral en lamina, cubierta en lamina galvanizada o aluminizada con aislamiento termico. Luces superiores a 30 metros, alturas libres de 10 m o mas. Puentes grua posibles."
+        }
+      },
+      "capitulos": [
+        { "codigo": 1,  "nombre": "Preliminares",     "porcentajes": { "default": 0  } },
+        { "codigo": 2,  "nombre": "Cimentaciones",    "porcentajes": { "default": 0  } },
+        { "codigo": 3,  "nombre": "Ins. Subterraneas","porcentajes": { "default": 0  } },
+        { "codigo": 4,  "nombre": "Mamposterias",     "porcentajes": { "default": 10 } },
+        { "codigo": 5,  "nombre": "Pañetes",          "porcentajes": { "default": 5  } },
+        { "codigo": 6,  "nombre": "Estructuras",      "porcentajes": { "default": 26 } },
+        { "codigo": 7,  "nombre": "Cubiertas",        "porcentajes": { "default": 18 } },
+        { "codigo": 8,  "nombre": "Pisos",            "porcentajes": { "default": 12 } },
+        { "codigo": 9,  "nombre": "Enchapes",         "porcentajes": { "default": 1  } },
+        { "codigo": 10, "nombre": "Ins. Hidraulicas", "porcentajes": { "default": 4  } },
+        { "codigo": 11, "nombre": "Ins. Electricas",  "porcentajes": { "default": 4  } },
+        { "codigo": 12, "nombre": "Ap. Sanitarios",   "porcentajes": { "default": 2  } },
+        { "codigo": 13, "nombre": "Carp. Madera",     "porcentajes": { "default": 2  } },
+        { "codigo": 14, "nombre": "Cerrajerias",      "porcentajes": { "default": 1  } },
+        { "codigo": 15, "nombre": "Carp. Metalica",   "porcentajes": { "default": 8  } },
+        { "codigo": 16, "nombre": "Equipos",          "porcentajes": { "default": 0  } },
+        { "codigo": 20, "nombre": "Acabados",         "porcentajes": { "default": 3  } },
+        { "codigo": 22, "nombre": "Eq. Admon Obra",   "porcentajes": { "default": 4  } }
+      ]
+    },
+    "mezanine_1p": {
+      "label": "Mezanine 1er piso",
+      "codigo_ispal": 3068,
+      "descripcion": "Entrepiso o mezzanine en primer piso, construido dentro de una edificacion existente (bodega, local o nave industrial). Estructura metalica mixta, piso en placa de concreto o metaldeck, barandas de seguridad. Aumenta el area util sin modificar la cubierta principal.",
+      "niveles": {
+        "default": {
+          "label": "Estandar",
+          "orden": 1,
+          "descripcion": "Entrepiso metalico en primer piso dentro de una nave industrial. Estructura en perfiles metalicos, viguetas, losa en placa colaborante (metaldeck) o concreto aligerado, baranda perimetral, escalera de acceso. Cargas vivas moderadas (oficinas, almacen ligero)."
+        }
+      },
+      "capitulos": [
+        { "codigo": 1,  "nombre": "Preliminares",     "porcentajes": { "default": 0  } },
+        { "codigo": 2,  "nombre": "Cimentaciones",    "porcentajes": { "default": 0  } },
+        { "codigo": 3,  "nombre": "Ins. Subterraneas","porcentajes": { "default": 0  } },
+        { "codigo": 4,  "nombre": "Mamposterias",     "porcentajes": { "default": 5  } },
+        { "codigo": 5,  "nombre": "Pañetes",          "porcentajes": { "default": 8  } },
+        { "codigo": 6,  "nombre": "Estructuras",      "porcentajes": { "default": 18 } },
+        { "codigo": 7,  "nombre": "Cubiertas",        "porcentajes": { "default": 8  } },
+        { "codigo": 8,  "nombre": "Pisos",            "porcentajes": { "default": 7  } },
+        { "codigo": 9,  "nombre": "Enchapes",         "porcentajes": { "default": 4  } },
+        { "codigo": 10, "nombre": "Ins. Hidraulicas", "porcentajes": { "default": 5  } },
+        { "codigo": 11, "nombre": "Ins. Electricas",  "porcentajes": { "default": 8  } },
+        { "codigo": 12, "nombre": "Ap. Sanitarios",   "porcentajes": { "default": 4  } },
+        { "codigo": 13, "nombre": "Carp. Madera",     "porcentajes": { "default": 6  } },
+        { "codigo": 14, "nombre": "Cerrajerias",      "porcentajes": { "default": 1  } },
+        { "codigo": 15, "nombre": "Carp. Metalica",   "porcentajes": { "default": 4  } },
+        { "codigo": 16, "nombre": "Equipos",          "porcentajes": { "default": 0  } },
+        { "codigo": 20, "nombre": "Acabados",         "porcentajes": { "default": 12 } },
+        { "codigo": 22, "nombre": "Eq. Admon Obra",   "porcentajes": { "default": 10 } }
+      ]
+    },
+    "mezanine_2p": {
+      "label": "Mezanine 2do piso",
+      "codigo_ispal": 3069,
+      "descripcion": "Entrepiso o mezzanine en segundo piso, optimiza el uso del volumen vertical de una nave industrial. Estructura metalica, mayor exigencia de carga viva, requiere diseno de conexiones y cimentacion reforzadas.",
+      "niveles": {
+        "default": {
+          "label": "Estandar",
+          "orden": 1,
+          "descripcion": "Entrepiso metalico en segundo piso, mayor altura libre, requiere refuerzo en la cimentacion y conexiones de las columnas. Usos tipicos: oficinas administrativas, salas de reunion, archivos o almacenamiento liviano. Acabados intermedios."
+        }
+      },
+      "capitulos": [
+        { "codigo": 1,  "nombre": "Preliminares",     "porcentajes": { "default": 0  } },
+        { "codigo": 2,  "nombre": "Cimentaciones",    "porcentajes": { "default": 0  } },
+        { "codigo": 3,  "nombre": "Ins. Subterraneas","porcentajes": { "default": 0  } },
+        { "codigo": 4,  "nombre": "Mamposterias",     "porcentajes": { "default": 5  } },
+        { "codigo": 5,  "nombre": "Pañetes",          "porcentajes": { "default": 8  } },
+        { "codigo": 6,  "nombre": "Estructuras",      "porcentajes": { "default": 12 } },
+        { "codigo": 7,  "nombre": "Cubiertas",        "porcentajes": { "default": 8  } },
+        { "codigo": 8,  "nombre": "Pisos",            "porcentajes": { "default": 7  } },
+        { "codigo": 9,  "nombre": "Enchapes",         "porcentajes": { "default": 4  } },
+        { "codigo": 10, "nombre": "Ins. Hidraulicas", "porcentajes": { "default": 5  } },
+        { "codigo": 11, "nombre": "Ins. Electricas",  "porcentajes": { "default": 8  } },
+        { "codigo": 12, "nombre": "Ap. Sanitarios",   "porcentajes": { "default": 4  } },
+        { "codigo": 13, "nombre": "Carp. Madera",     "porcentajes": { "default": 6  } },
+        { "codigo": 14, "nombre": "Cerrajerias",      "porcentajes": { "default": 1  } },
+        { "codigo": 15, "nombre": "Carp. Metalica",   "porcentajes": { "default": 4  } },
+        { "codigo": 16, "nombre": "Equipos",          "porcentajes": { "default": 0  } },
+        { "codigo": 20, "nombre": "Acabados",         "porcentajes": { "default": 14 } },
+        { "codigo": 22, "nombre": "Eq. Admon Obra",   "porcentajes": { "default": 14 } }
+      ]
+    },
+    "parqueos_sotano": {
+      "label": "Parqueos Sotano",
+      "codigo_ispal": 170,
+      "descripcion": "Parqueadero subterraneo, ubicado bajo edificacion o espacio publico. Estructura en concreto reforzado, muros de contencion, piso en concreto pulido o endurecido, rampas de acceso, senalizacion y ventilacion mecanica. Uno o varios niveles bajo tierra.",
+      "niveles": {
+        "default": {
+          "label": "Estandar",
+          "orden": 1,
+          "descripcion": "Uno o varios niveles soterrados para estacionamiento vehicular. Muros de contencion en concreto, losa de entrepiso aligerada o maciza, sistema de drenaje con pendiente al 2%, rejillas de ventilacion, senalizacion horizontal y vertical, sistema contra incendio."
+        }
+      },
+      "capitulos": [
+        { "codigo": 1,  "nombre": "Preliminares",     "porcentajes": { "default": 0  } },
+        { "codigo": 2,  "nombre": "Cimentaciones",    "porcentajes": { "default": 0  } },
+        { "codigo": 3,  "nombre": "Ins. Subterraneas","porcentajes": { "default": 0  } },
+        { "codigo": 4,  "nombre": "Mamposterias",     "porcentajes": { "default": 6  } },
+        { "codigo": 5,  "nombre": "Pañetes",          "porcentajes": { "default": 0  } },
+        { "codigo": 6,  "nombre": "Estructuras",      "porcentajes": { "default": 45 } },
+        { "codigo": 7,  "nombre": "Cubiertas",        "porcentajes": { "default": 0  } },
+        { "codigo": 8,  "nombre": "Pisos",            "porcentajes": { "default": 12 } },
+        { "codigo": 9,  "nombre": "Enchapes",         "porcentajes": { "default": 0  } },
+        { "codigo": 10, "nombre": "Ins. Hidraulicas", "porcentajes": { "default": 3  } },
+        { "codigo": 11, "nombre": "Ins. Electricas",  "porcentajes": { "default": 4  } },
+        { "codigo": 12, "nombre": "Ap. Sanitarios",   "porcentajes": { "default": 0  } },
+        { "codigo": 13, "nombre": "Carp. Madera",     "porcentajes": { "default": 0  } },
+        { "codigo": 14, "nombre": "Cerrajerias",      "porcentajes": { "default": 0  } },
+        { "codigo": 15, "nombre": "Carp. Metalica",   "porcentajes": { "default": 0  } },
+        { "codigo": 16, "nombre": "Equipos",          "porcentajes": { "default": 0  } },
+        { "codigo": 20, "nombre": "Acabados",         "porcentajes": { "default": 3  } },
+        { "codigo": 22, "nombre": "Eq. Admon Obra",   "porcentajes": { "default": 27 } }
+      ]
+    },
+    "parqueos_edificio": {
+      "label": "Parqueos Edificio",
+      "codigo_ispal": 171,
+      "descripcion": "Parqueadero en edificio, ocupando pisos exclusivos o como parte de la estructura de una edificacion comercial o residencial. Estructura en concreto, pisos de transito vehicular con pendiente para drenaje, capacidad multiple, integrado a la circulacion vehicular del edificio.",
+      "niveles": {
+        "default": {
+          "label": "Estandar",
+          "orden": 1,
+          "descripcion": "Pisos exclusivos de estacionamiento dentro de un edificio. Estructura en concreto, piso con endurecedor de transito vehicular y pendiente al 2% para drenaje, rampas rectas o helicoidales, senalizacion, red contra incendio, ventilacion natural o mecanica segun NSR-10."
+        }
+      },
+      "capitulos": [
+        { "codigo": 1,  "nombre": "Preliminares",     "porcentajes": { "default": 0  } },
+        { "codigo": 2,  "nombre": "Cimentaciones",    "porcentajes": { "default": 0  } },
+        { "codigo": 3,  "nombre": "Ins. Subterraneas","porcentajes": { "default": 0  } },
+        { "codigo": 4,  "nombre": "Mamposterias",     "porcentajes": { "default": 8  } },
+        { "codigo": 5,  "nombre": "Pañetes",          "porcentajes": { "default": 0  } },
+        { "codigo": 6,  "nombre": "Estructuras",      "porcentajes": { "default": 50 } },
+        { "codigo": 7,  "nombre": "Cubiertas",        "porcentajes": { "default": 0  } },
+        { "codigo": 8,  "nombre": "Pisos",            "porcentajes": { "default": 13 } },
+        { "codigo": 9,  "nombre": "Enchapes",         "porcentajes": { "default": 0  } },
+        { "codigo": 10, "nombre": "Ins. Hidraulicas", "porcentajes": { "default": 3  } },
+        { "codigo": 11, "nombre": "Ins. Electricas",  "porcentajes": { "default": 5  } },
+        { "codigo": 12, "nombre": "Ap. Sanitarios",   "porcentajes": { "default": 0  } },
+        { "codigo": 13, "nombre": "Carp. Madera",     "porcentajes": { "default": 0  } },
+        { "codigo": 14, "nombre": "Cerrajerias",      "porcentajes": { "default": 0  } },
+        { "codigo": 15, "nombre": "Carp. Metalica",   "porcentajes": { "default": 0  } },
+        { "codigo": 16, "nombre": "Equipos",          "porcentajes": { "default": 0  } },
+        { "codigo": 20, "nombre": "Acabados",         "porcentajes": { "default": 3  } },
+        { "codigo": 22, "nombre": "Eq. Admon Obra",   "porcentajes": { "default": 18 } }
+      ]
+    }
+  }
+}

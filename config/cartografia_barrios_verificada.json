@@ -1,0 +1,36 @@
+{
+  "source": "MIDAS Cartagena - validacion manual sectorial",
+  "updated_on": "2026-06-02",
+  "barrios": [
+    {
+      "barrio": "CRESPO",
+      "area_hectareas": "141.70",
+      "perimetro_metros": "9535.82",
+      "medicion_source": "MIDAS Cartagena / validacion manual del analista"
+    },
+    {
+      "barrio": "PIE DE LA POPA",
+      "area_hectareas": "50.02",
+      "perimetro_metros": "3291.33",
+      "medicion_source": "MIDAS Cartagena / validacion manual del analista"
+    },
+    {
+      "barrio": "BELLAVISTA",
+      "area_hectareas": "11.08",
+      "perimetro_metros": "1437.12",
+      "medicion_source": "MIDAS Cartagena / validacion manual del analista"
+    },
+    {
+      "barrio": "BOSTON",
+      "area_hectareas": "30.28",
+      "perimetro_metros": "2591.85",
+      "medicion_source": "MIDAS Cartagena / validacion manual del analista"
+    },
+    {
+      "barrio": "ALAMEDA LA VICTORIA",
+      "area_hectareas": "46.39",
+      "perimetro_metros": "3026.29",
+      "medicion_source": "MIDAS Cartagena / validacion manual del analista"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+name: Desplegar en Hostinger
+
+# Cada push a main valida el codigo y lo sincroniza por SSH con el servidor.
+# Tambien se puede lanzar a mano desde la pestana Actions.
+#
+# Secrets requeridos (Settings > Secrets and variables > Actions):
+#   HOSTINGER_SSH_HOST   IP o host SSH (hPanel > Avanzado > Acceso SSH)
+#   HOSTINGER_SSH_PORT   Puerto SSH (en Hostinger normalmente 65002)
+#   HOSTINGER_SSH_USER   Usuario SSH (uXXXXXXXXX)
+#   HOSTINGER_SSH_KEY    Clave privada de despliegue (contenido completo)
+#   HOSTINGER_PATH       Carpeta destino, p. ej. /home/uXXXXXXXXX/domains/midominio.com/public_html
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: despliegue-produccion
+  cancel-in-progress: false
+
+jobs:
+  verificar:
+    name: Validar codigo
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          tools: composer:v2
+          coverage: none
+
+      - name: Sintaxis PHP
+        run: |
+          find . -name '*.php' -not -path './vendor/*' -print0 \
+            | xargs -0 -n1 -P4 php -l > /dev/null
+
+      - name: Instalar dependencias
+        run: composer install --no-interaction --prefer-dist
+
+      - name: Pruebas (informativas, no bloquean el despliegue)
+        continue-on-error: true
+        run: vendor/bin/phpunit
+
+  desplegar:
+    name: Subir a Hostinger
+    needs: verificar
+    runs-on: ubuntu-latest
+    env:
+      SSH_HOST: ${{ secrets.HOSTINGER_SSH_HOST }}
+      SSH_PORT: ${{ secrets.HOSTINGER_SSH_PORT }}
+      SSH_USER: ${{ secrets.HOSTINGER_SSH_USER }}
+      SSH_KEY: ${{ secrets.HOSTINGER_SSH_KEY }}
+      DEPLOY_PATH: ${{ secrets.HOSTINGER_PATH }}
+    steps:
+      - name: Comprobar secrets
+        id: cfg
+        run: |
+          if [ -z "$SSH_HOST" ] || [ -z "$SSH_USER" ] || [ -z "$SSH_KEY" ] || [ -z "$DEPLOY_PATH" ]; then
+            echo "::warning::Faltan secrets de Hostinger; se omite el despliegue."
+            echo "listo=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "listo=si" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.cfg.outputs.listo == 'si'
+
+      - uses: shivammathur/setup-php@v2
+        if: steps.cfg.outputs.listo == 'si'
+        with:
+          php-version: '8.2'
+          tools: composer:v2
+          coverage: none
+
+      - name: Dependencias de produccion
+        if: steps.cfg.outputs.listo == 'si'
+        run: composer install --no-dev --optimize-autoloader --no-interaction --prefer-dist
+
+      - name: Preparar SSH
+        if: steps.cfg.outputs.listo == 'si'
+        run: |
+          mkdir -p ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          ssh-keyscan -p "${SSH_PORT:-65002}" "$SSH_HOST" >> ~/.ssh/known_hosts 2>/dev/null
+
+      - name: Verificar config/local.php en el servidor
+        if: steps.cfg.outputs.listo == 'si'
+        run: |
+          ssh -i ~/.ssh/deploy_key -p "${SSH_PORT:-65002}" "$SSH_USER@$SSH_HOST" \
+            "test -f '$DEPLOY_PATH/config/local.php'" || {
+              echo "::error::No existe config/local.php en el servidor. Crealo a partir de config/local.example.php antes de desplegar (ver README)."
+              exit 1
+            }
+
+      - name: Sincronizar archivos
+        if: steps.cfg.outputs.listo == 'si'
+        run: |
+          rsync -rltz --omit-dir-times --itemize-changes \
+            --filter='merge .github/deploy-filter.txt' \
+            -e "ssh -i ~/.ssh/deploy_key -p ${SSH_PORT:-65002}" \
+            ./ "$SSH_USER@$SSH_HOST:$DEPLOY_PATH/"

@@ -1,0 +1,305 @@
+{
+  "fuente": "Estimaciones basadas en la pagina 8 (Costos Directos Promedio) de la revista SISPAC No. 204, Septiembre-Octubre 2025. Las descripciones de cada tipo son las del SISPAC. Los % de cada capitulo son estimados razonados a partir de la descripcion del tipo y las ponderaciones tipicas del mercado colombiano (no son datos oficiales de la revista - el desglose por capitulo esta en otra pagina no compartida). El flag estimado=true permite identificarlos y refinarlos en campo.",
+  "edificaciones": {
+    "vivienda_vis_basico_128": {
+      "label": "Vivienda VIS Modulo Basico (128)",
+      "custom": true,
+      "estimado": true,
+      "codigo_sispac": 128,
+      "descripcion": "Estructura de muros de bloque de cemento. Cubierta en asbestos, cemento, area de 30 M2 en promedio, lote de seis metros de frente, con zona comun, bano, espacio de escalera, cocina y patio.",
+      "niveles": {
+        "estandar": { "label": "VIS Estandar", "orden": 1 }
+      },
+      "capitulos": [
+        { "codigo": 1,  "nombre": "Preliminares",       "porcentajes": { "estandar": 2.50 } },
+        { "codigo": 2,  "nombre": "Cimentaciones",      "porcentajes": { "estandar": 6.00 } },
+        { "codigo": 3,  "nombre": "Ins. Subterraneas",  "porcentajes": { "estandar": 0.50 } },
+        { "codigo": 4,  "nombre": "Mamposterias",       "porcentajes": { "estandar": 14.00 } },
+        { "codigo": 5,  "nombre": "Panetes",            "porcentajes": { "estandar": 6.00 } },
+        { "codigo": 6,  "nombre": "Estructuras",        "porcentajes": { "estandar": 22.00 } },
+        { "codigo": 7,  "nombre": "Cubiertas",          "porcentajes": { "estandar": 12.00 } },
+        { "codigo": 8,  "nombre": "Pisos",              "porcentajes": { "estandar": 5.00 } },
+        { "codigo": 9,  "nombre": "Enchapes",           "porcentajes": { "estandar": 0.00 } },
+        { "codigo": 10, "nombre": "Ins. Hidraulicas",   "porcentajes": { "estandar": 7.00 } },
+        { "codigo": 11, "nombre": "Ins. Electricas",    "porcentajes": { "estandar": 6.00 } },
+        { "codigo": 12, "nombre": "Ap. Sanitarios",     "porcentajes": { "estandar": 4.00 } },
+        { "codigo": 13, "nombre": "Carp. Madera",       "porcentajes": { "estandar": 4.00 } },
+        { "codigo": 14, "nombre": "Cerrajerias",        "porcentajes": { "estandar": 1.00 } },
+        { "codigo": 15, "nombre": "Carp. Metalica",     "porcentajes": { "estandar": 0.00 } },
+        { "codigo": 16, "nombre": "Equipos",            "porcentajes": { "estandar": 0.00 } },
+        { "codigo": 20, "nombre": "Acabados",           "porcentajes": { "estandar": 4.00 } },
+        { "codigo": 22, "nombre": "Eq. Admon Obra",     "porcentajes": { "estandar": 6.00 } }
+      ]
+    },
+    "vivienda_vip_129": {
+      "label": "Vivienda Interes Prioritario VIP (129)",
+      "custom": true,
+      "estimado": true,
+      "codigo_sispac": 129,
+      "descripcion": "Muros de bloque de arcilla, placa de cimentacion, cubierta en asbestos, area de 27 M2 en promedio, lote de seis metros de frente, con zona comun, bano, alcoba, cocina y patio.",
+      "niveles": {
+        "estandar": { "label": "VIP Estandar", "orden": 1 }
+      },
+      "capitulos": [
+        { "codigo": 1,  "nombre": "Preliminares",       "porcentajes": { "estandar": 2.00 } },
+        { "codigo": 2,  "nombre": "Cimentaciones",      "porcentajes": { "estandar": 5.50 } },
+        { "codigo": 3,  "nombre": "Ins. Subterraneas",  "porcentajes": { "estandar": 0.50 } },
+        { "codigo": 4,  "nombre": "Mamposterias",       "porcentajes": { "estandar": 13.00 } },
+        { "codigo": 5,  "nombre": "Panetes",            "porcentajes": { "estandar": 6.00 } },
+        { "codigo": 6,  "nombre": "Estructuras",        "porcentajes": { "estandar": 21.00 } },
+        { "codigo": 7,  "nombre": "Cubiertas",          "porcentajes": { "estandar": 10.00 } },
+        { "codigo": 8,  "nombre": "Pisos",              "porcentajes": { "estandar": 6.00 } },
+        { "codigo": 9,  "nombre": "Enchapes",           "porcentajes": { "estandar": 0.00 } },
+        { "codigo": 10, "nombre": "Ins. Hidraulicas",   "porcentajes": { "estandar": 7.00 } },
+        { "codigo": 11, "nombre": "Ins. Electricas",    "porcentajes": { "estandar": 6.00 } },
+        { "codigo": 12, "nombre": "Ap. Sanitarios",     "porcentajes": { "estandar": 4.00 } },
+        { "codigo": 13, "nombre": "Carp. Madera",       "porcentajes": { "estandar": 5.00 } },
+        { "codigo": 14, "nombre": "Cerrajerias",        "porcentajes": { "estandar": 1.00 } },
+        { "codigo": 15, "nombre": "Carp. Metalica",     "porcentajes": { "estandar": 0.00 } },
+        { "codigo": 16, "nombre": "Equipos",            "porcentajes": { "estandar": 0.00 } },
+        { "codigo": 20, "nombre": "Acabados",           "porcentajes": { "estandar": 6.00 } },
+        { "codigo": 22, "nombre": "Eq. Admon Obra",     "porcentajes": { "estandar": 7.00 } }
+      ]
+    },
+    "edificio_comercial_3060": {
+      "label": "Edificio Comercial (3060)",
+      "custom": true,
+      "estimado": true,
+      "codigo_sispac": 3060,
+      "descripcion": "Estructura tipica de concreto, alturas hasta 4 pisos, cubierta en concreto, banos colectivos, acabados interiores, pisos de ceramica.",
+      "niveles": {
+        "estandar": { "label": "Comercial Estandar", "orden": 1 }
+      },
+      "capitulos": [
+        { "codigo": 1,  "nombre": "Preliminares",       "porcentajes": { "estandar": 1.50 } },
+        { "codigo": 2,  "nombre": "Cimentaciones",      "porcentajes": { "estandar": 4.00 } },
+        { "codigo": 3,  "nombre": "Ins. Subterraneas",  "porcentajes": { "estandar": 1.00 } },
+        { "codigo": 4,  "nombre": "Mamposterias",       "porcentajes": { "estandar": 5.00 } },
+        { "codigo": 5,  "nombre": "Panetes",            "porcentajes": { "estandar": 6.00 } },
+        { "codigo": 6,  "nombre": "Estructuras",        "porcentajes": { "estandar": 35.00 } },
+        { "codigo": 7,  "nombre": "Cubiertas",          "porcentajes": { "estandar": 4.00 } },
+        { "codigo": 8,  "nombre": "Pisos",              "porcentajes": { "estandar": 7.00 } },
+        { "codigo": 9,  "nombre": "Enchapes",           "porcentajes": { "estandar": 5.00 } },
+        { "codigo": 10, "nombre": "Ins. Hidraulicas",   "porcentajes": { "estandar": 5.00 } },
+        { "codigo": 11, "nombre": "Ins. Electricas",    "porcentajes": { "estandar": 6.00 } },
+        { "codigo": 12, "nombre": "Ap. Sanitarios",     "porcentajes": { "estandar": 4.00 } },
+        { "codigo": 13, "nombre": "Carp. Madera",       "porcentajes": { "estandar": 3.00 } },
+        { "codigo": 14, "nombre": "Cerrajerias",        "porcentajes": { "estandar": 1.00 } },
+        { "codigo": 15, "nombre": "Carp. Metalica",     "porcentajes": { "estandar": 3.00 } },
+        { "codigo": 16, "nombre": "Equipos",            "porcentajes": { "estandar": 1.00 } },
+        { "codigo": 20, "nombre": "Acabados",           "porcentajes": { "estandar": 5.00 } },
+        { "codigo": 22, "nombre": "Eq. Admon Obra",     "porcentajes": { "estandar": 4.00 } }
+      ]
+    },
+    "bodega_tipo1_3065": {
+      "label": "Bodega Tipo 1 (3065)",
+      "custom": true,
+      "estimado": true,
+      "codigo_sispac": 3065,
+      "descripcion": "Estructura de concreto, cubierta de asbesto cemento, cerramientos en bloque, piso de concreto con oficinas en primer piso.",
+      "niveles": {
+        "estandar": { "label": "Bodega T1 Estandar", "orden": 1 }
+      },
+      "capitulos": [
+        { "codigo": 1,  "nombre": "Preliminares",       "porcentajes": { "estandar": 3.00 } },
+        { "codigo": 2,  "nombre": "Cimentaciones",      "porcentajes": { "estandar": 6.00 } },
+        { "codigo": 3,  "nombre": "Ins. Subterraneas",  "porcentajes": { "estandar": 0.00 } },
+        { "codigo": 4,  "nombre": "Mamposterias",       "porcentajes": { "estandar": 14.00 } },
+        { "codigo": 5,  "nombre": "Panetes",            "porcentajes": { "estandar": 5.00 } },
+        { "codigo": 6,  "nombre": "Estructuras",        "porcentajes": { "estandar": 28.00 } },
+        { "codigo": 7,  "nombre": "Cubiertas",          "porcentajes": { "estandar": 16.00 } },
+        { "codigo": 8,  "nombre": "Pisos",              "porcentajes": { "estandar": 13.00 } },
+        { "codigo": 9,  "nombre": "Enchapes",           "porcentajes": { "estandar": 0.50 } },
+        { "codigo": 10, "nombre": "Ins. Hidraulicas",   "porcentajes": { "estandar": 3.00 } },
+        { "codigo": 11, "nombre": "Ins. Electricas",    "porcentajes": { "estandar": 3.00 } },
+        { "codigo": 12, "nombre": "Ap. Sanitarios",     "porcentajes": { "estandar": 1.50 } },
+        { "codigo": 13, "nombre": "Carp. Madera",       "porcentajes": { "estandar": 1.00 } },
+        { "codigo": 14, "nombre": "Cerrajerias",        "porcentajes": { "estandar": 0.50 } },
+        { "codigo": 15, "nombre": "Carp. Metalica",     "porcentajes": { "estandar": 1.00 } },
+        { "codigo": 16, "nombre": "Equipos",            "porcentajes": { "estandar": 0.00 } },
+        { "codigo": 20, "nombre": "Acabados",           "porcentajes": { "estandar": 1.50 } },
+        { "codigo": 22, "nombre": "Eq. Admon Obra",     "porcentajes": { "estandar": 3.00 } }
+      ]
+    },
+    "bodega_tipo2_3066": {
+      "label": "Bodega Tipo 2 (3066)",
+      "custom": true,
+      "estimado": true,
+      "codigo_sispac": 3066,
+      "descripcion": "Estructura concreto con cercha metalica, cubierta de asbesto cemento, cerramientos en bloque, piso de concreto con oficinas en primer piso.",
+      "niveles": {
+        "estandar": { "label": "Bodega T2 Estandar", "orden": 1 }
+      },
+      "capitulos": [
+        { "codigo": 1,  "nombre": "Preliminares",       "porcentajes": { "estandar": 3.00 } },
+        { "codigo": 2,  "nombre": "Cimentaciones",      "porcentajes": { "estandar": 5.50 } },
+        { "codigo": 3,  "nombre": "Ins. Subterraneas",  "porcentajes": { "estandar": 0.00 } },
+        { "codigo": 4,  "nombre": "Mamposterias",       "porcentajes": { "estandar": 13.00 } },
+        { "codigo": 5,  "nombre": "Panetes",            "porcentajes": { "estandar": 5.00 } },
+        { "codigo": 6,  "nombre": "Estructuras",        "porcentajes": { "estandar": 26.00 } },
+        { "codigo": 7,  "nombre": "Cubiertas",          "porcentajes": { "estandar": 15.00 } },
+        { "codigo": 8,  "nombre": "Pisos",              "porcentajes": { "estandar": 12.00 } },
+        { "codigo": 9,  "nombre": "Enchapes",           "porcentajes": { "estandar": 0.50 } },
+        { "codigo": 10, "nombre": "Ins. Hidraulicas",   "porcentajes": { "estandar": 3.00 } },
+        { "codigo": 11, "nombre": "Ins. Electricas",    "porcentajes": { "estandar": 3.00 } },
+        { "codigo": 12, "nombre": "Ap. Sanitarios",     "porcentajes": { "estandar": 1.50 } },
+        { "codigo": 13, "nombre": "Carp. Madera",       "porcentajes": { "estandar": 1.00 } },
+        { "codigo": 14, "nombre": "Cerrajerias",        "porcentajes": { "estandar": 0.50 } },
+        { "codigo": 15, "nombre": "Carp. Metalica",     "porcentajes": { "estandar": 4.00 } },
+        { "codigo": 16, "nombre": "Equipos",            "porcentajes": { "estandar": 0.00 } },
+        { "codigo": 20, "nombre": "Acabados",           "porcentajes": { "estandar": 1.50 } },
+        { "codigo": 22, "nombre": "Eq. Admon Obra",     "porcentajes": { "estandar": 5.50 } }
+      ]
+    },
+    "bodega_tipo3_3067": {
+      "label": "Bodega Tipo 3 (3067)",
+      "custom": true,
+      "estimado": true,
+      "codigo_sispac": 3067,
+      "descripcion": "Estructura concreto con cercha metalica, cubierta lamina metalica, cerramientos en bloque, piso de concreto con oficinas en primer piso.",
+      "niveles": {
+        "estandar": { "label": "Bodega T3 Estandar", "orden": 1 }
+      },
+      "capitulos": [
+        { "codigo": 1,  "nombre": "Preliminares",       "porcentajes": { "estandar": 3.00 } },
+        { "codigo": 2,  "nombre": "Cimentaciones",      "porcentajes": { "estandar": 5.00 } },
+        { "codigo": 3,  "nombre": "Ins. Subterraneas",  "porcentajes": { "estandar": 0.00 } },
+        { "codigo": 4,  "nombre": "Mamposterias",       "porcentajes": { "estandar": 12.00 } },
+        { "codigo": 5,  "nombre": "Panetes",            "porcentajes": { "estandar": 5.00 } },
+        { "codigo": 6,  "nombre": "Estructuras",        "porcentajes": { "estandar": 24.00 } },
+        { "codigo": 7,  "nombre": "Cubiertas",          "porcentajes": { "estandar": 19.00 } },
+        { "codigo": 8,  "nombre": "Pisos",              "porcentajes": { "estandar": 12.00 } },
+        { "codigo": 9,  "nombre": "Enchapes",           "porcentajes": { "estandar": 0.50 } },
+        { "codigo": 10, "nombre": "Ins. Hidraulicas",   "porcentajes": { "estandar": 3.00 } },
+        { "codigo": 11, "nombre": "Ins. Electricas",    "porcentajes": { "estandar": 3.00 } },
+        { "codigo": 12, "nombre": "Ap. Sanitarios",     "porcentajes": { "estandar": 1.50 } },
+        { "codigo": 13, "nombre": "Carp. Madera",       "porcentajes": { "estandar": 1.00 } },
+        { "codigo": 14, "nombre": "Cerrajerias",        "porcentajes": { "estandar": 0.50 } },
+        { "codigo": 15, "nombre": "Carp. Metalica",     "porcentajes": { "estandar": 6.00 } },
+        { "codigo": 16, "nombre": "Equipos",            "porcentajes": { "estandar": 0.00 } },
+        { "codigo": 20, "nombre": "Acabados",           "porcentajes": { "estandar": 1.00 } },
+        { "codigo": 22, "nombre": "Eq. Admon Obra",     "porcentajes": { "estandar": 3.50 } }
+      ]
+    },
+    "mezanine_p1_3068": {
+      "label": "Mezanine Primer Piso Cubierta Lona (3068)",
+      "custom": true,
+      "estimado": true,
+      "codigo_sispac": 3068,
+      "descripcion": "Estructura de tipica de concreto, acabados totales para oficinas, con banos colectivos, damas y caballeros, puertas de madera y ventaneria en aluminio.",
+      "niveles": {
+        "estandar": { "label": "Mezanine P1 Estandar", "orden": 1 }
+      },
+      "capitulos": [
+        { "codigo": 1,  "nombre": "Preliminares",       "porcentajes": { "estandar": 1.00 } },
+        { "codigo": 2,  "nombre": "Cimentaciones",      "porcentajes": { "estandar": 2.00 } },
+        { "codigo": 3,  "nombre": "Ins. Subterraneas",  "porcentajes": { "estandar": 0.00 } },
+        { "codigo": 4,  "nombre": "Mamposterias",       "porcentajes": { "estandar": 5.00 } },
+        { "codigo": 5,  "nombre": "Panetes",            "porcentajes": { "estandar": 7.00 } },
+        { "codigo": 6,  "nombre": "Estructuras",        "porcentajes": { "estandar": 16.00 } },
+        { "codigo": 7,  "nombre": "Cubiertas",          "porcentajes": { "estandar": 8.00 } },
+        { "codigo": 8,  "nombre": "Pisos",              "porcentajes": { "estandar": 8.00 } },
+        { "codigo": 9,  "nombre": "Enchapes",           "porcentajes": { "estandar": 4.00 } },
+        { "codigo": 10, "nombre": "Ins. Hidraulicas",   "porcentajes": { "estandar": 5.00 } },
+        { "codigo": 11, "nombre": "Ins. Electricas",    "porcentajes": { "estandar": 7.00 } },
+        { "codigo": 12, "nombre": "Ap. Sanitarios",     "porcentajes": { "estandar": 4.00 } },
+        { "codigo": 13, "nombre": "Carp. Madera",       "porcentajes": { "estandar": 5.00 } },
+        { "codigo": 14, "nombre": "Cerrajerias",        "porcentajes": { "estandar": 1.00 } },
+        { "codigo": 15, "nombre": "Carp. Metalica",     "porcentajes": { "estandar": 3.00 } },
+        { "codigo": 16, "nombre": "Equipos",            "porcentajes": { "estandar": 1.00 } },
+        { "codigo": 20, "nombre": "Acabados",           "porcentajes": { "estandar": 12.00 } },
+        { "codigo": 22, "nombre": "Eq. Admon Obra",     "porcentajes": { "estandar": 11.00 } }
+      ]
+    },
+    "mezanine_p2_3069": {
+      "label": "Mezanine Segundo Piso Cubierta Lona (3069)",
+      "custom": true,
+      "estimado": true,
+      "codigo_sispac": 3069,
+      "descripcion": "Sobre estructura de tipica de concreto, acabados totales para oficinas, con banos colectivos, damas y caballeros, puertas de madera y ventaneria en aluminio.",
+      "niveles": {
+        "estandar": { "label": "Mezanine P2 Estandar", "orden": 1 }
+      },
+      "capitulos": [
+        { "codigo": 1,  "nombre": "Preliminares",       "porcentajes": { "estandar": 1.00 } },
+        { "codigo": 2,  "nombre": "Cimentaciones",      "porcentajes": { "estandar": 0.50 } },
+        { "codigo": 3,  "nombre": "Ins. Subterraneas",  "porcentajes": { "estandar": 0.00 } },
+        { "codigo": 4,  "nombre": "Mamposterias",       "porcentajes": { "estandar": 4.00 } },
+        { "codigo": 5,  "nombre": "Panetes",            "porcentajes": { "estandar": 7.00 } },
+        { "codigo": 6,  "nombre": "Estructuras",        "porcentajes": { "estandar": 10.00 } },
+        { "codigo": 7,  "nombre": "Cubiertas",          "porcentajes": { "estandar": 8.00 } },
+        { "codigo": 8,  "nombre": "Pisos",              "porcentajes": { "estandar": 8.00 } },
+        { "codigo": 9,  "nombre": "Enchapes",           "porcentajes": { "estandar": 4.00 } },
+        { "codigo": 10, "nombre": "Ins. Hidraulicas",   "porcentajes": { "estandar": 5.00 } },
+        { "codigo": 11, "nombre": "Ins. Electricas",    "porcentajes": { "estandar": 7.00 } },
+        { "codigo": 12, "nombre": "Ap. Sanitarios",     "porcentajes": { "estandar": 4.00 } },
+        { "codigo": 13, "nombre": "Carp. Madera",       "porcentajes": { "estandar": 5.00 } },
+        { "codigo": 14, "nombre": "Cerrajerias",        "porcentajes": { "estandar": 1.00 } },
+        { "codigo": 15, "nombre": "Carp. Metalica",     "porcentajes": { "estandar": 3.00 } },
+        { "codigo": 16, "nombre": "Equipos",            "porcentajes": { "estandar": 1.00 } },
+        { "codigo": 20, "nombre": "Acabados",           "porcentajes": { "estandar": 13.00 } },
+        { "codigo": 22, "nombre": "Eq. Admon Obra",     "porcentajes": { "estandar": 18.50 } }
+      ]
+    },
+    "parqueos_sotano_170": {
+      "label": "Parqueos en Sotano (170)",
+      "custom": true,
+      "estimado": true,
+      "codigo_sispac": 170,
+      "descripcion": "Estructura de tipica de concreto, sin acabados. Incluye excavacion y retiro, muros interiores divisorios. Para sumar en analisis de costo en sotanos.",
+      "niveles": {
+        "estandar": { "label": "Parqueos Sotano Estandar", "orden": 1 }
+      },
+      "capitulos": [
+        { "codigo": 1,  "nombre": "Preliminares",       "porcentajes": { "estandar": 10.00 } },
+        { "codigo": 2,  "nombre": "Cimentaciones",      "porcentajes": { "estandar": 4.00 } },
+        { "codigo": 3,  "nombre": "Ins. Subterraneas",  "porcentajes": { "estandar": 5.00 } },
+        { "codigo": 4,  "nombre": "Mamposterias",       "porcentajes": { "estandar": 7.00 } },
+        { "codigo": 5,  "nombre": "Panetes",            "porcentajes": { "estandar": 2.00 } },
+        { "codigo": 6,  "nombre": "Estructuras",        "porcentajes": { "estandar": 45.00 } },
+        { "codigo": 7,  "nombre": "Cubiertas",          "porcentajes": { "estandar": 0.00 } },
+        { "codigo": 8,  "nombre": "Pisos",              "porcentajes": { "estandar": 12.00 } },
+        { "codigo": 9,  "nombre": "Enchapes",           "porcentajes": { "estandar": 0.00 } },
+        { "codigo": 10, "nombre": "Ins. Hidraulicas",   "porcentajes": { "estandar": 3.00 } },
+        { "codigo": 11, "nombre": "Ins. Electricas",    "porcentajes": { "estandar": 4.00 } },
+        { "codigo": 12, "nombre": "Ap. Sanitarios",     "porcentajes": { "estandar": 0.00 } },
+        { "codigo": 13, "nombre": "Carp. Madera",       "porcentajes": { "estandar": 0.00 } },
+        { "codigo": 14, "nombre": "Cerrajerias",        "porcentajes": { "estandar": 0.00 } },
+        { "codigo": 15, "nombre": "Carp. Metalica",     "porcentajes": { "estandar": 0.00 } },
+        { "codigo": 16, "nombre": "Equipos",            "porcentajes": { "estandar": 0.00 } },
+        { "codigo": 20, "nombre": "Acabados",           "porcentajes": { "estandar": 2.00 } },
+        { "codigo": 22, "nombre": "Eq. Admon Obra",     "porcentajes": { "estandar": 6.00 } }
+      ]
+    },
+    "parqueos_edificio_171": {
+      "label": "Parqueos en Edificio (171)",
+      "custom": true,
+      "estimado": true,
+      "codigo_sispac": 171,
+      "descripcion": "Estructura de tipica de concreto, sin acabados. No incluye excavacion ni retiro, muros interiores divisorios. Para sumar en analisis de costo en edificio.",
+      "niveles": {
+        "estandar": { "label": "Parqueos Edificio Estandar", "orden": 1 }
+      },
+      "capitulos": [
+        { "codigo": 1,  "nombre": "Preliminares",       "porcentajes": { "estandar": 2.00 } },
+        { "codigo": 2,  "nombre": "Cimentaciones",      "porcentajes": { "estandar": 3.00 } },
+        { "codigo": 3,  "nombre": "Ins. Subterraneas",  "porcentajes": { "estandar": 1.00 } },
+        { "codigo": 4,  "nombre": "Mamposterias",       "porcentajes": { "estandar": 8.00 } },
+        { "codigo": 5,  "nombre": "Panetes",            "porcentajes": { "estandar": 2.00 } },
+        { "codigo": 6,  "nombre": "Estructuras",        "porcentajes": { "estandar": 52.00 } },
+        { "codigo": 7,  "nombre": "Cubiertas",          "porcentajes": { "estandar": 0.00 } },
+        { "codigo": 8,  "nombre": "Pisos",              "porcentajes": { "estandar": 14.00 } },
+        { "codigo": 9,  "nombre": "Enchapes",           "porcentajes": { "estandar": 0.00 } },
+        { "codigo": 10, "nombre": "Ins. Hidraulicas",   "porcentajes": { "estandar": 3.00 } },
+        { "codigo": 11, "nombre": "Ins. Electricas",    "porcentajes": { "estandar": 5.00 } },
+        { "codigo": 12, "nombre": "Ap. Sanitarios",     "porcentajes": { "estandar": 0.00 } },
+        { "codigo": 13, "nombre": "Carp. Madera",       "porcentajes": { "estandar": 0.00 } },
+        { "codigo": 14, "nombre": "Cerrajerias",        "porcentajes": { "estandar": 0.00 } },
+        { "codigo": 15, "nombre": "Carp. Metalica",     "porcentajes": { "estandar": 0.00 } },
+        { "codigo": 16, "nombre": "Equipos",            "porcentajes": { "estandar": 0.00 } },
+        { "codigo": 20, "nombre": "Acabados",           "porcentajes": { "estandar": 2.00 } },
+        { "codigo": 22, "nombre": "Eq. Admon Obra",     "porcentajes": { "estandar": 8.00 } }
+      ]
+    }
+  }
+}
